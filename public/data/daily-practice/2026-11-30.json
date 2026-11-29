@@ -1,0 +1,846 @@
+{
+  "date": "2026-11-30",
+  "articles": [
+    {
+      "id": 1,
+      "category": "technology",
+      "source": "CGTN",
+      "sourceUrl": "https://news.cgtn.com/news/2026-11-21/APEC-blueprint-advances-regional-digital-connectivity-1Sfhx6BYZaM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=Tech&Sci",
+      "title": "APEC blueprint advances regional digital connectivity",
+      "titleCn": "APEC蓝图推进区域数字互联互通",
+      "summary": "APEC blueprint advances regional digital connectivity",
+      "summaryCn": "亚太经合组织通过互联互通蓝图，推动基础设施、制度合作和人员交流，并促进卫星互联网、智能交通和自动驾驶等技术发展。",
+      "wordCount": 496,
+      "paragraphs": [
+        {
+          "en": "The 33rd Asia-Pacific Economic Cooperation (APEC) Economic Leaders' Meeting {{0}} the APEC Connectivity Blueprint on Thursday, setting out {{1}} for strengthening links across the Asia-Pacific through {{2}}, {{3}} cooperation and people-to-people exchanges. Under its physical {{20}} pillar, the blueprint encourages economies to develop reliable, scalable, trusted, secure and {{4}} communication infrastructure, extend {{5}} networks to rural and remote areas, and create an {{6}} environment for next-generation connectivity technologies and services, including low-Earth-orbit (LEO) satellites. It also calls for innovation and digital transformation in transport, encouraging the exploration of safe and secure {{7}} and unmanned technologies and emerging mobility solutions, supported by voluntary exchanges of experiences and best practices. Satellite networks expand connectivity\nLEO satellite internet can provide communications support for maritime operations, remote areas and emergency response. China is accelerating the development of two large-scale satellite internet {{8}}, Guowang and Qianfan, each planned as a 10,000-satellite-class network.",
+          "cn": "第33届亚太经济合作组织（APEC）经济领导人会议于周四通过了《APEC互联互通蓝图》，提出了通过基础设施、制度合作和人员交流加强亚太地区联系的优先事项。在物理连通性支柱下，该蓝图鼓励各经济体发展可靠、可扩展、可信、安全且有韧性的通信基础设施，将可接入网络扩展到农村和偏远地区，并为下一代连接技术和服务（包括低地球轨道卫星）创造有利环境。它还呼吁交通领域的创新和数字化转型，鼓励探索安全可靠的自主和无人技术以及新兴出行解决方案，并支持自愿交流经验和最佳实践。卫星网络扩展连通性。低地球轨道卫星互联网可为海上作业、偏远地区和应急响应提供通信支持。中国正在加速发展两个大型卫星互联网星座——国网和千帆，每个都计划建设为万颗卫星级网络。"
+        },
+        {
+          "en": "On November 9, China launched the 29th group of low-orbit internet satellites from the Hainan commercial spacecraft launch site aboard a Long March-12 carrier rocket. The country had carried out 80 space launches so far this year, with satellite internet {{9}} missions accounting for nearly one-third, according to the Ministry of Industry and Information Technology (MIIT). Satellite technology is also being used to strengthen communications {{10}} in remote communities. In June, two lightweight, {{11}} satellite base stations were installed at the Bapo and Longyuan village committees in Dulongjiang Township, southwest China's Yunnan Province. They form part of a {{12}} network combining dual-route fiber-optic cables, microwave links and satellite connections, helping maintain communications when natural disasters damage ground-based cables.",
+          "cn": "11月9日，中国在海南商业航天发射场使用长征十二号运载火箭成功发射第29组低轨互联网卫星。据工业和信息化部（MIIT）数据，今年中国已实施80次航天发射，其中卫星互联网部署任务占比近三分之一。卫星技术也被用于增强偏远社区的通信韧性。今年6月，两个轻量级一体化卫星基站被安装在云南省西南部独龙江乡的巴坡村和龙元村村委会。它们构成了一个由双路由光纤电缆、微波链路和卫星连接组成的备份网络的一部分，有助于在地面电缆因自然灾害受损时保持通信。"
+        },
+        {
+          "en": "Digital transport and autonomous driving gain ground\nChina is also expanding the use of intelligent and connected vehicles. According to figures released at the 2026 World Intelligent Connected Vehicles Conference in October, more than 70% of new passenger cars sold in China were equipped with Level 2 combined driver-assistance functions. The first batch of Level 3 conditional automated-driving models has also entered road trials in designated areas. The country has opened 57,000 kilometers of roads for testing and {{14}}, with {{13}} test mileage exceeding 220 million kilometers, according to MIIT. Meanwhile, more than 80,000 kilometers of {{15}} roads have undergone digital upgrades, while over 30,000 kilometers of roads have been opened for autonomous-driving tests, according to the Ministry of Transport.",
+          "cn": "数字交通和自动驾驶取得进展。中国也在扩大智能网联汽车的使用。根据10月举行的2026世界智能网联汽车大会发布的数据，中国销售的新乘用车中超过70%配备了L2级组合驾驶辅助功能。首批L3级有条件自动驾驶车型也已在指定区域进入道路测试。据工信部数据，全国已开放57,000公里道路用于测试和示范，累计测试里程超过2.2亿公里。同时，据交通运输部数据，超过80,000公里干线公路已完成数字化升级，超过30,000公里道路已开放用于自动驾驶测试。"
+        },
+        {
+          "en": "Intelligent heavy-duty trucks are also undergoing field trials and demonstrations in various locations. In the heavy-truck sector, China National Heavy Duty Truck Group (Sinotruk) has deployed its intelligent-driving products in trunk {{16}}, ports and mining operations, with cumulative operating mileage exceeding 100 million kilometers. In July, JD Logistics, Sinotruk and autonomous-driving company Inceptio Technology launched what they described as the express delivery industry's first Level 4 autonomous heavy-truck {{17}} demonstration project. The demonstration route is located within Beijing's high-level autonomous-driving demonstration zone. Under the APEC blueprint, senior officials will discuss {{18}} progress once a year from 2027 to 2030, providing a platform for economies to share experience and {{19}} regional connectivity.",
+          "cn": "智能重型卡车也在多地开展现场试验和示范。在重卡领域，中国重型汽车集团（中国重汽）已将其智能驾驶产品部署到干线物流、港口和采矿作业中，累计运营里程超过1亿公里。7月，京东物流、中国重汽和自动驾驶公司嬴彻科技推出了他们所称的快递行业首个L4级自动驾驶重卡货运示范项目。示范路线位于北京高级别自动驾驶示范区内。根据APEC蓝图，高级官员将从2027年到2030年每年讨论一次实施进展，为各经济体分享经验和推进区域互联互通提供平台。"
+        }
+      ],
+      "blanks": [
+        {
+          "id": 0,
+          "answer": "adopted",
+          "hint": "v. 通过，采纳",
+          "difficulty": "medium"
+        },
+        {
+          "id": 1,
+          "answer": "priorities",
+          "hint": "n. 优先事项",
+          "difficulty": "medium"
+        },
+        {
+          "id": 2,
+          "answer": "infrastructure",
+          "hint": "n. 基础设施",
+          "difficulty": "medium"
+        },
+        {
+          "id": 3,
+          "answer": "institutional",
+          "hint": "adj. 制度的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 4,
+          "answer": "resilient",
+          "hint": "adj. 有韧性的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 5,
+          "answer": "accessible",
+          "hint": "adj. 可接入的，可到达的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 6,
+          "answer": "enabling",
+          "hint": "adj. 有利的，赋能的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 7,
+          "answer": "autonomous",
+          "hint": "adj. 自主的，自动驾驶的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 8,
+          "answer": "constellations",
+          "hint": "n. 星座（卫星网络）",
+          "difficulty": "hard"
+        },
+        {
+          "id": 9,
+          "answer": "deployment",
+          "hint": "n. 部署",
+          "difficulty": "medium"
+        },
+        {
+          "id": 10,
+          "answer": "resilience",
+          "hint": "n. 韧性，恢复力",
+          "difficulty": "hard"
+        },
+        {
+          "id": 11,
+          "answer": "integrated",
+          "hint": "adj. 集成的，一体化的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 12,
+          "answer": "backup",
+          "hint": "n. 备份",
+          "difficulty": "easy"
+        },
+        {
+          "id": 13,
+          "answer": "cumulative",
+          "hint": "adj. 累计的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 14,
+          "answer": "demonstration",
+          "hint": "n. 示范，演示",
+          "difficulty": "medium"
+        },
+        {
+          "id": 15,
+          "answer": "trunk",
+          "hint": "adj. 干线的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 16,
+          "answer": "logistics",
+          "hint": "n. 物流",
+          "difficulty": "medium"
+        },
+        {
+          "id": 17,
+          "answer": "freight",
+          "hint": "n. 货运",
+          "difficulty": "medium"
+        },
+        {
+          "id": 18,
+          "answer": "implementation",
+          "hint": "n. 实施，执行",
+          "difficulty": "hard"
+        },
+        {
+          "id": 19,
+          "answer": "advance",
+          "hint": "v. 推进，促进",
+          "difficulty": "medium"
+        },
+        {
+          "id": 20,
+          "answer": "connectivity",
+          "hint": "n. 连通性，互联互通",
+          "difficulty": "medium"
+        }
+      ],
+      "fullText": "The 33rd Asia-Pacific Economic Cooperation (APEC) Economic Leaders' Meeting adopted the APEC Connectivity Blueprint on Thursday, setting out priorities for strengthening links across the Asia-Pacific through infrastructure, institutional cooperation and people-to-people exchanges.\nUnder its physical connectivity pillar, the blueprint encourages economies to develop reliable, scalable, trusted, secure and resilient communication infrastructure, extend accessible networks to rural and remote areas, and create an enabling environment for next-generation connectivity technologies and services, including low-Earth-orbit (LEO) satellites.\nIt also calls for innovation and digital transformation in transport, encouraging the exploration of safe and secure autonomous and unmanned technologies and emerging mobility solutions, supported by voluntary exchanges of experiences and best practices.\nSatellite networks expand connectivity\nLEO satellite internet can provide communications support for maritime operations, remote areas and emergency response. China is accelerating the development of two large-scale satellite internet constellations, Guowang and Qianfan, each planned as a 10,000-satellite-class network.\nOn November 9, China launched the 29th group of low-orbit internet satellites from the Hainan commercial spacecraft launch site aboard a Long March-12 carrier rocket. The country had carried out 80 space launches so far this year, with satellite internet deployment missions accounting for nearly one-third, according to the Ministry of Industry and Information Technology (MIIT).\nSatellite technology is also being used to strengthen communications resilience in remote communities. In June, two lightweight, integrated satellite base stations were installed at the Bapo and Longyuan village committees in Dulongjiang Township, southwest China's Yunnan Province. They form part of a backup network combining dual-route fiber-optic cables, microwave links and satellite connections, helping maintain communications when natural disasters damage ground-based cables.\nDigital transport and autonomous driving gain ground\nChina is also expanding the use of intelligent and connected vehicles. According to figures released at the 2026 World Intelligent Connected Vehicles Conference in October, more than 70% of new passenger cars sold in China were equipped with Level 2 combined driver-assistance functions. The first batch of Level 3 conditional automated-driving models has also entered road trials in designated areas.\nThe country has opened 57,000 kilometers of roads for testing and demonstration, with cumulative test mileage exceeding 220 million kilometers, according to MIIT.\nMeanwhile, more than 80,000 kilometers of trunk roads have undergone digital upgrades, while over 30,000 kilometers of roads have been opened for autonomous-driving tests, according to the Ministry of Transport. Intelligent heavy-duty trucks are also undergoing field trials and demonstrations in various locations.\nIn the heavy-truck sector, China National Heavy Duty Truck Group (Sinotruk) has deployed its intelligent-driving products in trunk logistics, ports and mining operations, with cumulative operating mileage exceeding 100 million kilometers.\nIn July, JD Logistics, Sinotruk and autonomous-driving company Inceptio Technology launched what they described as the express delivery industry's first Level 4 autonomous heavy-truck freight demonstration project. The demonstration route is located within Beijing's high-level autonomous-driving demonstration zone.\nUnder the APEC blueprint, senior officials will discuss implementation progress once a year from 2027 to 2030, providing a platform for economies to share experience and advance regional connectivity.",
+      "fullTextCn": "第33届亚太经济合作组织（APEC）经济领导人会议于周四通过了《APEC互联互通蓝图》，提出了通过基础设施、制度合作和人员交流加强亚太地区联系的优先事项。在物理连通性支柱下，该蓝图鼓励各经济体发展可靠、可扩展、可信、安全且有韧性的通信基础设施，将可接入网络扩展到农村和偏远地区，并为下一代连接技术和服务（包括低地球轨道卫星）创造有利环境。它还呼吁交通领域的创新和数字化转型，鼓励探索安全可靠的自主和无人技术以及新兴出行解决方案，并支持自愿交流经验和最佳实践。卫星网络扩展连通性。低地球轨道卫星互联网可为海上作业、偏远地区和应急响应提供通信支持。中国正在加速发展两个大型卫星互联网星座——国网和千帆，每个都计划建设为万颗卫星级网络。\n\n11月9日，中国在海南商业航天发射场使用长征十二号运载火箭成功发射第29组低轨互联网卫星。据工业和信息化部（MIIT）数据，今年中国已实施80次航天发射，其中卫星互联网部署任务占比近三分之一。卫星技术也被用于增强偏远社区的通信韧性。今年6月，两个轻量级一体化卫星基站被安装在云南省西南部独龙江乡的巴坡村和龙元村村委会。它们构成了一个由双路由光纤电缆、微波链路和卫星连接组成的备份网络的一部分，有助于在地面电缆因自然灾害受损时保持通信。\n\n数字交通和自动驾驶取得进展。中国也在扩大智能网联汽车的使用。根据10月举行的2026世界智能网联汽车大会发布的数据，中国销售的新乘用车中超过70%配备了L2级组合驾驶辅助功能。首批L3级有条件自动驾驶车型也已在指定区域进入道路测试。据工信部数据，全国已开放57,000公里道路用于测试和示范，累计测试里程超过2.2亿公里。同时，据交通运输部数据，超过80,000公里干线公路已完成数字化升级，超过30,000公里道路已开放用于自动驾驶测试。\n\n智能重型卡车也在多地开展现场试验和示范。在重卡领域，中国重型汽车集团（中国重汽）已将其智能驾驶产品部署到干线物流、港口和采矿作业中，累计运营里程超过1亿公里。7月，京东物流、中国重汽和自动驾驶公司嬴彻科技推出了他们所称的快递行业首个L4级自动驾驶重卡货运示范项目。示范路线位于北京高级别自动驾驶示范区内。根据APEC蓝图，高级官员将从2027年到2030年每年讨论一次实施进展，为各经济体分享经验和推进区域互联互通提供平台。"
+    },
+    {
+      "id": 2,
+      "category": "military",
+      "source": "CGTN",
+      "sourceUrl": "https://news.cgtn.com/news/2026-11-29/Houthis-claim-5-attacks-on-Saudi-targets-amid-Yemen-escalation-1SswCj2Ezjq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+      "title": "Houthis claim 5 attacks on Saudi targets amid Yemen escalation",
+      "titleCn": "胡塞武装声称在也门局势升级之际对沙特目标发动五次袭击",
+      "summary": "Yemen's Houthi group has claimed to have carried out five operations targeting Saudi infrastructure over the past 48 hours, while the Saudi-led coalition said it had intercepted several missiles launched toward the kingdom. Meanwhile, fighting continued inside Yemen, with both sides reporting casualties and intensified military operations amid escalating cross-border hostilities.",
+      "summaryCn": "胡塞武装声称在过去48小时内对沙特阿拉伯的多个目标发动了五次军事行动，包括机场、雷达和能源设施，而沙特领导的联军则表示已拦截并摧毁了多枚导弹，双方冲突持续升级。",
+      "wordCount": 521,
+      "paragraphs": [
+        {
+          "en": "Yemen's Houthi group said on Saturday that it had carried out five military {{0}} against Saudi Arabia over the past 48 hours, {{1}} an international airport, radar {{2}} and major energy {{3}}. In a televised statement aired by Houthi-run al-Masirah TV, Houthi military {{4}} Yahya Sarea said the first operation targeted King Khalid International Airport in Riyadh, while the second {{5}} {{6}} two radar installations in the southwestern cities of Abha and Khamis Mushait. The third and fourth operations targeted the Jazan Refinery in southwestern Saudi Arabia and the Hawiyah Gas Plant in the Eastern Province, {{7}}, Sarea said, claiming that both attacks caused fires at the targeted facilities. The fifth operation targeted power plants in Al-Shuqaiq and Jazan in southwestern Saudi Arabia, he said, claiming {{8}} {{24}} to both facilities. Sarea described the five operations as a response to airstrikes attributed to Saudi Arabia targeting power stations and other civilian {{9}} across Yemen. He said the group would continue its cross-border attacks, {{10}} its policy of responding to \"{{11}} with escalation\" until military operations against Houthi-held areas of Yemen ceased and what the group describes as a {{12}} on those areas was lifted.",
+          "cn": "也门胡塞武装组织周六表示，过去48小时内对沙特阿拉伯实施了五次军事行动，目标包括一个国际机场、雷达设施和主要能源设施。胡塞武装军事发言人叶海亚·萨雷亚在胡塞武装控制的马西拉电视台播出的电视声明中说，第一次行动针对利雅得的哈立德国王国际机场，第二次行动据称摧毁了西南部城市艾卜哈和哈米斯穆谢特的兩个雷达设施。萨雷亚说，第三次和第四次行动分别针对沙特阿拉伯西南部的吉赞炼油厂和东部省的胡赖斯天然气厂，并声称这两次袭击均在目标设施引发火灾。他说，第五次行动针对沙特阿拉伯西南部的舒盖格和吉赞的发电厂，声称对两处设施造成重大破坏。萨雷亚将五次行动描述为对归咎于沙特阿拉伯的空袭的回应，这些空袭针对也门各地的发电站和其他民用基础设施。他表示该组织将继续其跨境袭击，重申其“以升级应对升级”的政策，直到针对胡塞武装控制区的军事行动停止，以及该组织所称的对这些地区的封锁解除。"
+        },
+        {
+          "en": "The reported Houthi attacks and the extent of the claimed damage could not be {{13}} {{14}}. The Saudi-led {{16}}, meanwhile, said on Saturday that it had {{15}} and destroyed several missiles launched by the Houthi group toward different regions of the kingdom. Coalition spokesperson Turki Al-Maliki said on social media platform X that the coalition had intercepted and destroyed three {{17}} missiles launched by the Houthi group toward the southern region, as well as a cruise missile launched toward the Riyadh region. Al-Maliki said air defense forces had also intercepted and destroyed a ballistic missile launched toward Al-Shuqaiq, with falling {{18}} causing no civilian injuries. He added that attempts to target civilians and civilian facilities \"will be responded to.\"\nThe escalation also coincided with continued fighting inside Yemen, where both sides reported {{19}} and military operations. Residents inspect damage in a residential neighborhood following airstrikes in Houthi-controlled Sanaa, Yemen, November 28, 2026.",
+          "cn": "据报道的胡塞武装袭击及其声称的破坏程度无法独立核实。与此同时，沙特领导的联军周六表示，已拦截并摧毁了胡塞武装向沙特王国不同地区发射的多枚导弹。联军发言人图尔基·马利基在社交媒体平台X上表示，联军拦截并摧毁了胡塞武装向南部地区发射的三枚弹道导弹，以及向利雅得地区发射的一枚巡航导弹。马利基说，防空部队还拦截并摧毁了一枚向舒盖格发射的弹道导弹，坠落的碎片未造成平民伤亡。他补充说，针对平民和民用设施的企图“将得到回应”。此次升级还恰逢也门境内持续的战斗，双方均报告了伤亡和军事行动。2026年11月28日，居民在也门胡塞武装控制的萨那检查空袭后居民区的损坏情况。"
+        },
+        {
+          "en": "The {{20}} of Saudi airstrikes on Sanaa Province on October 24 reportedly included eight deaths and more than 10 injuries, according to Houthi-run al-Masirah TV. Yemen's government forces said on Saturday that Houthi attacks had killed 11 people and wounded 10 others. Majid al-Nuzaili, spokesperson for the government forces, said in a statement posted on X that the casualties resulted from Houthi missile, mortar and drone attacks, as well as sniper fire, with most recorded in the southwestern province of Taiz. Al-Nuzaili said government forces, supported by the Saudi-led coalition, had {{23}} 779 air, artillery and drone strikes in recent hours, claiming to have \"{{21}}\" 87 Houthi commanders and fighters and destroyed or damaged 63 military assets. In a separate statement on X, Sarea said Saudi forces had launched 86 airstrikes and missile attacks across Yemen over the past 24 hours. He also claimed that Houthi forces had shot down a Saudi ScanEagle {{22}} drone near Jazan in southwestern Saudi Arabia, describing it as the eighth aircraft of its type downed since the escalation began.",
+          "cn": "据胡塞武装控制的马西拉电视台报道，10月24日沙特对萨那省的空袭后果包括8人死亡、10多人受伤。也门政府军周六表示，胡塞武装的袭击已造成11人死亡、10人受伤。政府军发言人马吉德·努扎伊利在X上发布的一份声明中说，伤亡是由胡塞武装的导弹、迫击炮和无人机袭击以及狙击手射击造成的，其中大部分记录在西南部的塔伊兹省。努扎伊利说，在沙特领导的联军支持下，政府军近几个小时内进行了779次空中、炮击和无人机打击，声称“消灭”了87名胡塞武装指挥官和战斗人员，并摧毁或损坏了63件军事资产。在X上的另一份声明中，萨雷亚说，沙特部队在过去24小时内在也门各地发动了86次空袭和导弹袭击。他还声称，胡塞武装在沙特阿拉伯西南部的吉赞附近击落了一架沙特扫描鹰侦察无人机，称这是自升级开始以来击落的第八架此类飞机。"
+        }
+      ],
+      "blanks": [
+        {
+          "id": 0,
+          "answer": "operations",
+          "hint": "n. 行动",
+          "difficulty": "easy"
+        },
+        {
+          "id": 1,
+          "answer": "targeting",
+          "hint": "v. 针对",
+          "difficulty": "medium"
+        },
+        {
+          "id": 2,
+          "answer": "installations",
+          "hint": "n. 设施",
+          "difficulty": "medium"
+        },
+        {
+          "id": 3,
+          "answer": "facilities",
+          "hint": "n. 设施",
+          "difficulty": "easy"
+        },
+        {
+          "id": 4,
+          "answer": "spokesperson",
+          "hint": "n. 发言人",
+          "difficulty": "medium"
+        },
+        {
+          "id": 5,
+          "answer": "allegedly",
+          "hint": "adv. 据称",
+          "difficulty": "hard"
+        },
+        {
+          "id": 6,
+          "answer": "disabled",
+          "hint": "v. 使失效",
+          "difficulty": "hard"
+        },
+        {
+          "id": 7,
+          "answer": "respectively",
+          "hint": "adv. 分别地",
+          "difficulty": "medium"
+        },
+        {
+          "id": 8,
+          "answer": "significant",
+          "hint": "adj. 显著的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 9,
+          "answer": "infrastructure",
+          "hint": "n. 基础设施",
+          "difficulty": "hard"
+        },
+        {
+          "id": 10,
+          "answer": "reiterating",
+          "hint": "v. 重申",
+          "difficulty": "hard"
+        },
+        {
+          "id": 11,
+          "answer": "escalation",
+          "hint": "n. 升级",
+          "difficulty": "medium"
+        },
+        {
+          "id": 12,
+          "answer": "blockade",
+          "hint": "n. 封锁",
+          "difficulty": "hard"
+        },
+        {
+          "id": 13,
+          "answer": "independently",
+          "hint": "adv. 独立地",
+          "difficulty": "medium"
+        },
+        {
+          "id": 14,
+          "answer": "verified",
+          "hint": "v. 核实",
+          "difficulty": "medium"
+        },
+        {
+          "id": 15,
+          "answer": "intercepted",
+          "hint": "v. 拦截",
+          "difficulty": "hard"
+        },
+        {
+          "id": 16,
+          "answer": "coalition",
+          "hint": "n. 联军",
+          "difficulty": "medium"
+        },
+        {
+          "id": 17,
+          "answer": "ballistic",
+          "hint": "adj. 弹道的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 18,
+          "answer": "debris",
+          "hint": "n. 碎片",
+          "difficulty": "hard"
+        },
+        {
+          "id": 19,
+          "answer": "casualties",
+          "hint": "n. 伤亡",
+          "difficulty": "medium"
+        },
+        {
+          "id": 20,
+          "answer": "aftermath",
+          "hint": "n. 后果",
+          "difficulty": "hard"
+        },
+        {
+          "id": 21,
+          "answer": "neutralized",
+          "hint": "v. 消灭",
+          "difficulty": "hard"
+        },
+        {
+          "id": 22,
+          "answer": "reconnaissance",
+          "hint": "n. 侦察",
+          "difficulty": "hard"
+        },
+        {
+          "id": 23,
+          "answer": "conducted",
+          "hint": "v. 进行",
+          "difficulty": "medium"
+        },
+        {
+          "id": 24,
+          "answer": "damage",
+          "hint": "n. 损坏",
+          "difficulty": "easy"
+        }
+      ],
+      "fullText": "Yemen's Houthi group said on Saturday that it had carried out five military operations against Saudi Arabia over the past 48 hours, targeting an international airport, radar installations and major energy facilities.\nIn a televised statement aired by Houthi-run al-Masirah TV, Houthi military spokesperson Yahya Sarea said the first operation targeted King Khalid International Airport in Riyadh, while the second allegedly disabled two radar installations in the southwestern cities of Abha and Khamis Mushait.\nThe third and fourth operations targeted the Jazan Refinery in southwestern Saudi Arabia and the Hawiyah Gas Plant in the Eastern Province, respectively, Sarea said, claiming that both attacks caused fires at the targeted facilities.\nThe fifth operation targeted power plants in Al-Shuqaiq and Jazan in southwestern Saudi Arabia, he said, claiming significant damage to both facilities.\nSarea described the five operations as a response to airstrikes attributed to Saudi Arabia targeting power stations and other civilian infrastructure across Yemen. He said the group would continue its cross-border attacks, reiterating its policy of responding to \"escalation with escalation\" until military operations against Houthi-held areas of Yemen ceased and what the group describes as a blockade on those areas was lifted.\nThe reported Houthi attacks and the extent of the claimed damage could not be independently verified.\nThe Saudi-led coalition, meanwhile, said on Saturday that it had intercepted and destroyed several missiles launched by the Houthi group toward different regions of the kingdom.\nCoalition spokesperson Turki Al-Maliki said on social media platform X that the coalition had intercepted and destroyed three ballistic missiles launched by the Houthi group toward the southern region, as well as a cruise missile launched toward the Riyadh region.\nAl-Maliki said air defense forces had also intercepted and destroyed a ballistic missile launched toward Al-Shuqaiq, with falling debris causing no civilian injuries. He added that attempts to target civilians and civilian facilities \"will be responded to.\"\nThe escalation also coincided with continued fighting inside Yemen, where both sides reported casualties and military operations.\nResidents inspect damage in a residential neighborhood following airstrikes in Houthi-controlled Sanaa, Yemen, November 28, 2026. \nThe aftermath of Saudi airstrikes on Sanaa Province on October 24 reportedly included eight deaths and more than 10 injuries, according to Houthi-run al-Masirah TV.\nYemen's government forces said on Saturday that Houthi attacks had killed 11 people and wounded 10 others. Majid al-Nuzaili, spokesperson for the government forces, said in a statement posted on X that the casualties resulted from Houthi missile, mortar and drone attacks, as well as sniper fire, with most recorded in the southwestern province of Taiz.\nAl-Nuzaili said government forces, supported by the Saudi-led coalition, had conducted 779 air, artillery and drone strikes in recent hours, claiming to have \"neutralized\" 87 Houthi commanders and fighters and destroyed or damaged 63 military assets.\nIn a separate statement on X, Sarea said Saudi forces had launched 86 airstrikes and missile attacks across Yemen over the past 24 hours. He also claimed that Houthi forces had shot down a Saudi ScanEagle reconnaissance drone near Jazan in southwestern Saudi Arabia, describing it as the eighth aircraft of its type downed since the escalation began.",
+      "fullTextCn": "也门胡塞武装组织周六表示，过去48小时内对沙特阿拉伯实施了五次军事行动，目标包括一个国际机场、雷达设施和主要能源设施。胡塞武装军事发言人叶海亚·萨雷亚在胡塞武装控制的马西拉电视台播出的电视声明中说，第一次行动针对利雅得的哈立德国王国际机场，第二次行动据称摧毁了西南部城市艾卜哈和哈米斯穆谢特的兩个雷达设施。萨雷亚说，第三次和第四次行动分别针对沙特阿拉伯西南部的吉赞炼油厂和东部省的胡赖斯天然气厂，并声称这两次袭击均在目标设施引发火灾。他说，第五次行动针对沙特阿拉伯西南部的舒盖格和吉赞的发电厂，声称对两处设施造成重大破坏。萨雷亚将五次行动描述为对归咎于沙特阿拉伯的空袭的回应，这些空袭针对也门各地的发电站和其他民用基础设施。他表示该组织将继续其跨境袭击，重申其“以升级应对升级”的政策，直到针对胡塞武装控制区的军事行动停止，以及该组织所称的对这些地区的封锁解除。\n\n据报道的胡塞武装袭击及其声称的破坏程度无法独立核实。与此同时，沙特领导的联军周六表示，已拦截并摧毁了胡塞武装向沙特王国不同地区发射的多枚导弹。联军发言人图尔基·马利基在社交媒体平台X上表示，联军拦截并摧毁了胡塞武装向南部地区发射的三枚弹道导弹，以及向利雅得地区发射的一枚巡航导弹。马利基说，防空部队还拦截并摧毁了一枚向舒盖格发射的弹道导弹，坠落的碎片未造成平民伤亡。他补充说，针对平民和民用设施的企图“将得到回应”。此次升级还恰逢也门境内持续的战斗，双方均报告了伤亡和军事行动。2026年11月28日，居民在也门胡塞武装控制的萨那检查空袭后居民区的损坏情况。\n\n据胡塞武装控制的马西拉电视台报道，10月24日沙特对萨那省的空袭后果包括8人死亡、10多人受伤。也门政府军周六表示，胡塞武装的袭击已造成11人死亡、10人受伤。政府军发言人马吉德·努扎伊利在X上发布的一份声明中说，伤亡是由胡塞武装的导弹、迫击炮和无人机袭击以及狙击手射击造成的，其中大部分记录在西南部的塔伊兹省。努扎伊利说，在沙特领导的联军支持下，政府军近几个小时内进行了779次空中、炮击和无人机打击，声称“消灭”了87名胡塞武装指挥官和战斗人员，并摧毁或损坏了63件军事资产。在X上的另一份声明中，萨雷亚说，沙特部队在过去24小时内在也门各地发动了86次空袭和导弹袭击。他还声称，胡塞武装在沙特阿拉伯西南部的吉赞附近击落了一架沙特扫描鹰侦察无人机，称这是自升级开始以来击落的第八架此类飞机。"
+    },
+    {
+      "id": 3,
+      "category": "military",
+      "source": "CGTN",
+      "sourceUrl": "https://news.cgtn.com/news/2026-11-27/Chinese-spokesperson-says-Japan-disrupts-peace-in-Asia-Pacific-1Sp9gszJIZ2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "title": "Chinese spokesperson says Japan disrupts peace in Asia-Pacific",
+      "titleCn": "中国发言人表示日本破坏亚太和平",
+      "summary": "Japan's moves to expand its military presence in the South China Sea and deepen military cooperation with regional countries are undermining regional peace and stability, a Chinese Defense Ministry spokesperson said on Thursday.",
+      "summaryCn": "中国国防部发言人陈曦指出，日本扩大在南海的军事存在、深化与地区国家的军事合作，并发布报告为干涉南海问题辩护，破坏地区和平稳定，中方要求日方停止炒作南海问题。",
+      "wordCount": 369,
+      "paragraphs": [
+        {
+          "en": "Chen Xi, a spokesperson for the Chinese Ministry of National Defense, speaks at a regular press conference in Beijing, China. /Chinese Ministry of National Defense\nJapan's moves to {{0}} its military {{1}} in the South China Sea and deepen military {{6}} with regional countries are {{2}} regional peace and {{3}}, a Chinese Defense Ministry spokesperson said on Thursday. The National Institute for Defense Studies under Japan's Ministry of Defense recently released the so-called China Security Report 2027, {{4}} that Japan maintain its presence in the South China Sea and {{5}} minilateral cooperation with allies and partners. Japan has also announced plans to provide the Philippines with coastal {{7}} radars and surveillance drones under its Official Security Assistance program. The report, under the {{8}} of academic research, seeks to {{9}} Japan's {{10}} in the South China Sea issue, fuel tensions in the Asia-Pacific and smear China's {{11}} law-enforcement operations, said Chen Xi, spokesperson for China's Ministry of National Defense, at a regular press conference. It also {{12}} the Japanese authorities' {{13}} to expand their military capabilities and break free from the country's exclusively defense-oriented principle, Chen said, urging the international community to remain highly {{14}}.",
+          "cn": "中国国防部发言人周四表示，日本扩大在南海的军事存在、深化与地区国家的军事合作，正在破坏地区和平与稳定。日本防卫省下属的防卫研究所最近发布了所谓的《中国安全战略报告2027》，建议日本维持在南海的存在，并加强与盟友和伙伴的小多边合作。日本还宣布计划根据其“政府安全保障能力强化支援”项目向菲律宾提供海岸监视雷达和监视无人机。中国国防部发言人陈曦在例行记者会上表示，该报告以学术研究为幌子，试图为日本干涉南海问题辩护，煽动亚太紧张局势，并抹黑中国合法的执法行动。陈曦说，这也暴露了日本当局扩大军事能力、摆脱该国专守防卫原则的野心，并敦促国际社会保持高度警惕。"
+        },
+        {
+          "en": "The South China Sea islands are China's {{15}} territory, and Japan, as a non-party to the South China Sea issue, has no right to make irresponsible remarks on the matter, Chen stressed. During World War II, Japan committed numerous crimes in China, including the illegal occupation of China's islands and reefs in the South China Sea, which led to the immense suffering of the Chinese people, Chen said. In recent years, Japan has used so-called external threats as a {{16}} to {{17}} security concerns among neighboring countries, supply weapons and equipment to regional countries such as the Philippines, and form exclusive military groupings, he said. By provoking {{18}} in an attempt to expand its military presence in the South China Sea, Japan has harmed the common interests of regional countries and disrupted peace and tranquility in the Asia-Pacific, Chen said. \"We require the Japanese side to stop fueling tensions over the South China Sea issue. Any attempt to challenge China's sovereign rights and interests and undermine regional peace and stability will not succeed,\" he said.",
+          "cn": "陈曦强调，南海诸岛是中国固有领土，日本作为南海问题的非当事方，无权对此事说三道四。陈曦说，二战期间，日本在中国犯下无数罪行，包括非法占领中国在南海的岛礁，给中国人民带来巨大苦难。他说，近年来，日本以所谓外部威胁为借口，煽动邻国的安全担忧，向菲律宾等地区国家提供武器装备，并组建排他性军事集团。陈曦说，日本通过在南海挑起对抗以图扩大军事存在，损害了地区国家的共同利益，破坏了亚太的和平与安宁。他说：“我们要求日方停止炒作南海问题。任何挑战中国主权和权益、破坏地区和平稳定的企图都不会得逞。”"
+        }
+      ],
+      "blanks": [
+        {
+          "id": 0,
+          "answer": "expand",
+          "hint": "v. 扩大",
+          "difficulty": "easy"
+        },
+        {
+          "id": 1,
+          "answer": "presence",
+          "hint": "n. 存在；军事存在",
+          "difficulty": "medium"
+        },
+        {
+          "id": 2,
+          "answer": "undermining",
+          "hint": "v. 破坏；削弱",
+          "difficulty": "medium"
+        },
+        {
+          "id": 3,
+          "answer": "stability",
+          "hint": "n. 稳定",
+          "difficulty": "easy"
+        },
+        {
+          "id": 4,
+          "answer": "recommending",
+          "hint": "v. 建议",
+          "difficulty": "medium"
+        },
+        {
+          "id": 5,
+          "answer": "strengthen",
+          "hint": "v. 加强",
+          "difficulty": "easy"
+        },
+        {
+          "id": 6,
+          "answer": "cooperation",
+          "hint": "n. 合作",
+          "difficulty": "easy"
+        },
+        {
+          "id": 7,
+          "answer": "surveillance",
+          "hint": "n. 监视；监控",
+          "difficulty": "hard"
+        },
+        {
+          "id": 8,
+          "answer": "guise",
+          "hint": "n. 幌子；伪装",
+          "difficulty": "hard"
+        },
+        {
+          "id": 9,
+          "answer": "justify",
+          "hint": "v. 为…辩护；证明…正当",
+          "difficulty": "medium"
+        },
+        {
+          "id": 10,
+          "answer": "interference",
+          "hint": "n. 干涉",
+          "difficulty": "medium"
+        },
+        {
+          "id": 11,
+          "answer": "legitimate",
+          "hint": "adj. 合法的；正当的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 12,
+          "answer": "exposes",
+          "hint": "v. 揭露；暴露",
+          "difficulty": "medium"
+        },
+        {
+          "id": 13,
+          "answer": "ambitions",
+          "hint": "n. 野心；雄心",
+          "difficulty": "medium"
+        },
+        {
+          "id": 14,
+          "answer": "vigilant",
+          "hint": "adj. 警惕的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 15,
+          "answer": "inherent",
+          "hint": "adj. 固有的；内在的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 16,
+          "answer": "pretext",
+          "hint": "n. 借口；托词",
+          "difficulty": "hard"
+        },
+        {
+          "id": 17,
+          "answer": "incite",
+          "hint": "v. 煽动；激起",
+          "difficulty": "hard"
+        },
+        {
+          "id": 18,
+          "answer": "confrontation",
+          "hint": "n. 对抗；冲突",
+          "difficulty": "medium"
+        }
+      ],
+      "fullText": "Chen Xi, a spokesperson for the Chinese Ministry of National Defense, speaks at a regular press conference in Beijing, China. /Chinese Ministry of National Defense\nJapan's moves to expand its military presence in the South China Sea and deepen military cooperation with regional countries are undermining regional peace and stability, a Chinese Defense Ministry spokesperson said on Thursday.\nThe National Institute for Defense Studies under Japan's Ministry of Defense recently released the so-called China Security Report 2027, recommending that Japan maintain its presence in the South China Sea and strengthen minilateral cooperation with allies and partners. Japan has also announced plans to provide the Philippines with coastal surveillance radars and surveillance drones under its Official Security Assistance program.\nThe report, under the guise of academic research, seeks to justify Japan's interference in the South China Sea issue, fuel tensions in the Asia-Pacific and smear China's legitimate law-enforcement operations, said Chen Xi, spokesperson for China's Ministry of National Defense, at a regular press conference.\nIt also exposes the Japanese authorities' ambitions to expand their military capabilities and break free from the country's exclusively defense-oriented principle, Chen said, urging the international community to remain highly vigilant.\nThe South China Sea islands are China's inherent territory, and Japan, as a non-party to the South China Sea issue, has no right to make irresponsible remarks on the matter, Chen stressed.\nDuring World War II, Japan committed numerous crimes in China, including the illegal occupation of China's islands and reefs in the South China Sea, which led to the immense suffering of the Chinese people, Chen said.\nIn recent years, Japan has used so-called external threats as a pretext to incite security concerns among neighboring countries, supply weapons and equipment to regional countries such as the Philippines, and form exclusive military groupings, he said.\nBy provoking confrontation in an attempt to expand its military presence in the South China Sea, Japan has harmed the common interests of regional countries and disrupted peace and tranquility in the Asia-Pacific, Chen said.\n\"We require the Japanese side to stop fueling tensions over the South China Sea issue. Any attempt to challenge China's sovereign rights and interests and undermine regional peace and stability will not succeed,\" he said.",
+      "fullTextCn": "中国国防部发言人周四表示，日本扩大在南海的军事存在、深化与地区国家的军事合作，正在破坏地区和平与稳定。日本防卫省下属的防卫研究所最近发布了所谓的《中国安全战略报告2027》，建议日本维持在南海的存在，并加强与盟友和伙伴的小多边合作。日本还宣布计划根据其“政府安全保障能力强化支援”项目向菲律宾提供海岸监视雷达和监视无人机。中国国防部发言人陈曦在例行记者会上表示，该报告以学术研究为幌子，试图为日本干涉南海问题辩护，煽动亚太紧张局势，并抹黑中国合法的执法行动。陈曦说，这也暴露了日本当局扩大军事能力、摆脱该国专守防卫原则的野心，并敦促国际社会保持高度警惕。\n\n陈曦强调，南海诸岛是中国固有领土，日本作为南海问题的非当事方，无权对此事说三道四。陈曦说，二战期间，日本在中国犯下无数罪行，包括非法占领中国在南海的岛礁，给中国人民带来巨大苦难。他说，近年来，日本以所谓外部威胁为借口，煽动邻国的安全担忧，向菲律宾等地区国家提供武器装备，并组建排他性军事集团。陈曦说，日本通过在南海挑起对抗以图扩大军事存在，损害了地区国家的共同利益，破坏了亚太的和平与安宁。他说：“我们要求日方停止炒作南海问题。任何挑战中国主权和权益、破坏地区和平稳定的企图都不会得逞。”"
+    },
+    {
+      "id": 4,
+      "category": "society",
+      "source": "ECNS",
+      "sourceUrl": "http://www.ecns.cn/cns-wire/2026-11-27/detail-ihfnkzcu9658776.shtml",
+      "title": "Sanya aims to become world-class resort city within five years",
+      "titleCn": "三亚计划五年内建成世界级度假城市",
+      "summary": "South China's Sanya City will deepen cultural and tourism integration and transform from a traditional tourism city into a world-class resort and innovation city, according to a local government report released on Friday.",
+      "summaryCn": "三亚市发布政府报告，计划通过深化文旅融合、升级旅游供给与服务、创新产品与品牌，在五年内从传统旅游城市转型为世界级度假与创新城市。",
+      "wordCount": 332,
+      "paragraphs": [
+        {
+          "en": "(ECNS)-- South China's Sanya City will deepen cultural and tourism {{0}} and {{1}} from a traditional tourism city into a world-class {{23}} and {{24}} city, according to a local government report released on Friday. Tourism is a {{2}} industry for Sanya. Last year, the city's {{3}} tourists {{4}} 1 million, and tourism spending exceeded 100 billion yuan for the first time, according to local government data. By the end of the 15th Five-Year Plan, Sanya aims to receive more than 50 million tourists annually, with total tourism spending of more than 160 billion yuan and inbound tourists numbering more than 2 million, said Wang Qiyang, a member of the Standing Committee of the Hainan provincial Communist Party committee and Communist Party secretary of Sanya, while delivering a report to the city's ninth Party congress. To boost tourism spending and {{5}}, Sanya will {{6}} its tourism supply, services, marketing and {{16}} systems across the board, and protect and use its {{7}} cultural resources, including {{8}}, revolutionary, traditional folk, modern maritime and future fashion cultures, the government report stated.",
+          "cn": "（中新社）——根据周五发布的一份地方政府报告，中国南部的三亚市将深化文化与旅游融合，从传统旅游城市转型为世界级度假与创新城市。旅游业是三亚的支柱产业。根据当地政府数据，去年该市入境游客超过100万人次，旅游消费首次超过1000亿元。海南省委常委、三亚市委书记王祺扬在市第九次党代会上作报告时表示，到“十五五”规划末，三亚的目标是年接待游客超过5000万人次，旅游总消费超过1600亿元，入境游客超过200万人次。政府报告指出，为提升旅游消费和竞争力，三亚将全面升级旅游供给、服务、营销和治理体系，并保护和利用其特色文化资源，包括史前文化、革命文化、传统民俗文化、现代海洋文化和未来时尚文化。"
+        },
+        {
+          "en": "In product innovation, Sanya will advance {{9}} cultural-tourism projects and distinctive {{22}} spaces and upgrade traditional scenic spots and accommodation facilities. In services, Sanya will {{10}} the full service chain, {{11}} industry standards and access {{12}} and raise the quality of tourism services. It aims to build a city friendly to residents and visitors and maintain market order through law-based governance, an advance {{13}} mechanism and a four-in-one governance system involving government {{14}}, association self-discipline, enterprise {{15}} and social co-governance. Tianya District, Sanya's main urban area, will shift cultural tourism development from {{17}} on resources to leading with {{25}}, said Zhu Zhixing, the district's Communist Party secretary. The district will upgrade scenic spots including Tianya Haijiao, West Island, Sanya Bay and Tianya Town and {{18}} existing hotels while bringing in high-end brands.",
+          "cn": "在产品创新方面，三亚将推进标志性文旅项目和特色消费空间，升级传统景区和住宿设施。在服务方面，三亚将优化全服务链条，建立行业标准和准入机制，提升旅游服务质量。它旨在建设一个对居民和游客友好的城市，并通过依法治理、先行赔付机制以及涉及政府监管、协会自律、企业自主和社会共治的四位一体治理体系来维护市场秩序。三亚市委书记朱志兴表示，三亚主城区天涯区将推动文旅发展从依赖资源转向品牌引领。该区将升级天涯海角、西岛、三亚湾和天涯镇等景区，并改造现有酒店，同时引进高端品牌。"
+        },
+        {
+          "en": "It will also develop {{19}} tourism-culture, sports and {{20}} {{21}}, supporting the development of Sanya's core area as an international tourism consumption center.",
+          "cn": "它还将发展旅游与文化、体育和康养融合的场景，支持三亚核心区发展为国际旅游消费中心。"
+        }
+      ],
+      "blanks": [
+        {
+          "id": 0,
+          "answer": "integration",
+          "hint": "n. 融合",
+          "difficulty": "medium"
+        },
+        {
+          "id": 1,
+          "answer": "transform",
+          "hint": "v. 转变",
+          "difficulty": "medium"
+        },
+        {
+          "id": 2,
+          "answer": "pillar",
+          "hint": "n. 支柱",
+          "difficulty": "easy"
+        },
+        {
+          "id": 3,
+          "answer": "inbound",
+          "hint": "adj. 入境的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 4,
+          "answer": "exceeded",
+          "hint": "v. 超过",
+          "difficulty": "easy"
+        },
+        {
+          "id": 5,
+          "answer": "competitiveness",
+          "hint": "n. 竞争力",
+          "difficulty": "hard"
+        },
+        {
+          "id": 6,
+          "answer": "upgrade",
+          "hint": "v. 升级",
+          "difficulty": "easy"
+        },
+        {
+          "id": 7,
+          "answer": "distinctive",
+          "hint": "adj. 独特的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 8,
+          "answer": "prehistoric",
+          "hint": "adj. 史前的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 9,
+          "answer": "landmark",
+          "hint": "adj. 标志性的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 10,
+          "answer": "optimize",
+          "hint": "v. 优化",
+          "difficulty": "medium"
+        },
+        {
+          "id": 11,
+          "answer": "establish",
+          "hint": "v. 建立",
+          "difficulty": "easy"
+        },
+        {
+          "id": 12,
+          "answer": "mechanisms",
+          "hint": "n. 机制",
+          "difficulty": "medium"
+        },
+        {
+          "id": 13,
+          "answer": "compensation",
+          "hint": "n. 赔偿",
+          "difficulty": "medium"
+        },
+        {
+          "id": 14,
+          "answer": "regulation",
+          "hint": "n. 监管",
+          "difficulty": "medium"
+        },
+        {
+          "id": 15,
+          "answer": "autonomy",
+          "hint": "n. 自主",
+          "difficulty": "hard"
+        },
+        {
+          "id": 16,
+          "answer": "governance",
+          "hint": "n. 治理",
+          "difficulty": "medium"
+        },
+        {
+          "id": 17,
+          "answer": "relying",
+          "hint": "v. 依赖",
+          "difficulty": "easy"
+        },
+        {
+          "id": 18,
+          "answer": "renovate",
+          "hint": "v. 翻新",
+          "difficulty": "medium"
+        },
+        {
+          "id": 19,
+          "answer": "integrated",
+          "hint": "adj. 综合的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 20,
+          "answer": "wellness",
+          "hint": "n. 康养",
+          "difficulty": "medium"
+        },
+        {
+          "id": 21,
+          "answer": "scenarios",
+          "hint": "n. 场景",
+          "difficulty": "hard"
+        },
+        {
+          "id": 22,
+          "answer": "consumption",
+          "hint": "n. 消费",
+          "difficulty": "easy"
+        },
+        {
+          "id": 23,
+          "answer": "resort",
+          "hint": "n. 度假胜地",
+          "difficulty": "easy"
+        },
+        {
+          "id": 24,
+          "answer": "innovation",
+          "hint": "n. 创新",
+          "difficulty": "easy"
+        },
+        {
+          "id": 25,
+          "answer": "brands",
+          "hint": "n. 品牌",
+          "difficulty": "easy"
+        }
+      ],
+      "fullText": "(ECNS)-- South China's Sanya City will deepen cultural and tourism integration and transform from a traditional tourism city into a world-class resort and innovation city, according to a local government report released on Friday.\nTourism is a pillar industry for Sanya. Last year, the city's inbound tourists exceeded 1 million, and tourism spending exceeded 100 billion yuan for the first time, according to local government data.\nBy the end of the 15th Five-Year Plan, Sanya aims to receive more than 50 million tourists annually, with total tourism spending of more than 160 billion yuan and inbound tourists numbering more than 2 million, said Wang Qiyang, a member of the Standing Committee of the Hainan provincial Communist Party committee and Communist Party secretary of Sanya, while delivering a report to the city's ninth Party congress.\nTo boost tourism spending and competitiveness, Sanya will upgrade its tourism supply, services, marketing and governance systems across the board, and protect and use its distinctive cultural resources, including prehistoric, revolutionary, traditional folk, modern maritime and future fashion cultures, the government report stated.\nIn product innovation, Sanya will advance landmark cultural-tourism projects and distinctive consumption spaces and upgrade traditional scenic spots and accommodation facilities.\nIn services, Sanya will optimize the full service chain, establish industry standards and access mechanisms and raise the quality of tourism services.\nIt aims to build a city friendly to residents and visitors and maintain market order through law-based governance, an advance compensation mechanism and a four-in-one governance system involving government regulation, association self-discipline, enterprise autonomy and social co-governance.\nTianya District, Sanya's main urban area, will shift cultural tourism development from relying on resources to leading with brands, said Zhu Zhixing, the district's Communist Party secretary.\nThe district will upgrade scenic spots including Tianya Haijiao, West Island, Sanya Bay and Tianya Town and renovate existing hotels while bringing in high-end brands.\nIt will also develop integrated tourism-culture, sports and wellness scenarios, supporting the development of Sanya's core area as an international tourism consumption center.",
+      "fullTextCn": "（中新社）——根据周五发布的一份地方政府报告，中国南部的三亚市将深化文化与旅游融合，从传统旅游城市转型为世界级度假与创新城市。旅游业是三亚的支柱产业。根据当地政府数据，去年该市入境游客超过100万人次，旅游消费首次超过1000亿元。海南省委常委、三亚市委书记王祺扬在市第九次党代会上作报告时表示，到“十五五”规划末，三亚的目标是年接待游客超过5000万人次，旅游总消费超过1600亿元，入境游客超过200万人次。政府报告指出，为提升旅游消费和竞争力，三亚将全面升级旅游供给、服务、营销和治理体系，并保护和利用其特色文化资源，包括史前文化、革命文化、传统民俗文化、现代海洋文化和未来时尚文化。\n\n在产品创新方面，三亚将推进标志性文旅项目和特色消费空间，升级传统景区和住宿设施。在服务方面，三亚将优化全服务链条，建立行业标准和准入机制，提升旅游服务质量。它旨在建设一个对居民和游客友好的城市，并通过依法治理、先行赔付机制以及涉及政府监管、协会自律、企业自主和社会共治的四位一体治理体系来维护市场秩序。三亚市委书记朱志兴表示，三亚主城区天涯区将推动文旅发展从依赖资源转向品牌引领。该区将升级天涯海角、西岛、三亚湾和天涯镇等景区，并改造现有酒店，同时引进高端品牌。\n\n它还将发展旅游与文化、体育和康养融合的场景，支持三亚核心区发展为国际旅游消费中心。"
+    },
+    {
+      "id": 5,
+      "category": "education",
+      "source": "CGTN",
+      "sourceUrl": "https://news.cgtn.com/news/2026-11-28/Renowned-scientists-gather-in-Guangzhou-for-World-Life-Sci-Conference-1Sr3d7Lr2x2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+      "title": "Renowned scientists gather in Guangzhou for World Life-Sci Conference",
+      "titleCn": "著名科学家齐聚广州参加世界生命科学大会",
+      "summary": "Themed \"Life Science: Openness, Integration and Innovation,\" the 2026 World Life Science Conference opened at the Guangzhou Baiyun International Convention Center on Saturday.",
+      "summaryCn": "2026年世界生命科学大会在广州开幕，汇聚全球专家探讨生命科学前沿与开放合作。",
+      "wordCount": 341,
+      "paragraphs": [
+        {
+          "en": "{{0}} \"Life Science: Openness, {{1}} and {{2}},\" the 2026 World Life Science Conference opened at the Guangzhou Baiyun International Convention Center on Saturday. Opening ceremony of the 2026 World Life Science Conference at the Guangzhou Baiyun International Convention Center, November 28, 2026. /2026 World Life Science Conference\nLife sciences help humanity understand the {{3}} of life and {{4}} human health, and also provide key support for {{5}} challenges in global health, food, environment, energy, and other fields, said Chong Kang, one of the organizing committee chairs of the conference and the rotating chairman of the China Union of Life Science Societies, at the opening ceremony. As {{6}} integration continues to {{24}}, emerging technologies such as artificial intelligence (AI) and big data are further {{7}} this trend, creating {{8}} opportunities for the life sciences, Chong said. The conference aims to share the latest {{9}} in life sciences and explore new {{10}} for scientific and technological innovation.",
+          "cn": "以“生命科学：开放、融合、创新”为主题的2026年世界生命科学大会于周六在广州白云国际会议中心开幕。2026年11月28日，2026年世界生命科学大会开幕式在广州白云国际会议中心举行。/2026年世界生命科学大会\n大会组委会主席之一、中国生命科学学会联合体轮值主席种康在开幕式上表示，生命科学帮助人类理解生命的本质、保障人类健康，也为应对全球健康、粮食、环境、能源等领域的挑战提供关键支撑。种康说，随着跨学科融合不断深化，人工智能（AI）和大数据等新兴技术正在进一步加速这一趋势，为生命科学创造了前所未有的机遇。本次大会旨在分享生命科学的最新进展，探索科技创新的新路径。"
+        },
+        {
+          "en": "Chong expressed hope that the event would bring together researchers and experts from around the world to explore the {{11}} of life sciences, promote open {{12}}, and ensure that scientific research helps safeguard human health and {{13}} people across the globe. Ni Zhiyu, a member of the Leading Party Member Group and secretary of the Secretariat of the China Association for Science and Technology, said in her address that China attaches great importance to the development of life sciences, {{14}} the protection of public health as a key national strategy, and has made major strategic decisions and arrangements to advance the Healthy China {{15}}. The conference, held from November 28 to 30, is {{16}} hosted by the China Union of Life Science Societies and Sun Yat-sen University. The conference will feature 11 high-level keynote speeches {{17}} cutting-edge {{18}} across life sciences. Thirty-seven sub-forums will cover a broad {{19}} of topics, ranging from gene editing and AI-powered {{20}} medicine to public health systems and large health {{21}}.",
+          "cn": "种康表示，希望此次活动能汇聚来自世界各地的研究人员和专家，共同探索生命科学的前沿，促进开放合作，确保科学研究有助于保障人类健康并惠及全球人民。中国科学技术协会党组成员、书记处书记倪志宇在致辞中表示，中国高度重视生命科学的发展，将保护公众健康作为国家战略重点，并已作出重大战略决策和部署，推进健康中国行动。本次大会于11月28日至30日举行，由中国生命科学学会联合体和中山大学共同主办。大会将举办11场高水平主题演讲，展示生命科学领域的前沿突破。37个分论坛将涵盖广泛议题，从基因编辑和人工智能驱动的精准医学到公共卫生体系和大健康治理。"
+        },
+        {
+          "en": "It serves as an important {{22}} for the global life sciences community to {{23}} cutting-edge findings and deepen open cooperation.",
+          "cn": "它是全球生命科学界交流前沿发现、深化开放合作的重要平台。"
+        }
+      ],
+      "blanks": [
+        {
+          "id": 0,
+          "answer": "Themed",
+          "hint": "v. 以…为主题",
+          "difficulty": "medium"
+        },
+        {
+          "id": 1,
+          "answer": "Integration",
+          "hint": "n. 融合",
+          "difficulty": "medium"
+        },
+        {
+          "id": 2,
+          "answer": "Innovation",
+          "hint": "n. 创新",
+          "difficulty": "easy"
+        },
+        {
+          "id": 3,
+          "answer": "essence",
+          "hint": "n. 本质",
+          "difficulty": "medium"
+        },
+        {
+          "id": 4,
+          "answer": "safeguard",
+          "hint": "v. 保障；保护",
+          "difficulty": "hard"
+        },
+        {
+          "id": 5,
+          "answer": "addressing",
+          "hint": "v. 应对；解决",
+          "difficulty": "medium"
+        },
+        {
+          "id": 6,
+          "answer": "interdisciplinary",
+          "hint": "adj. 跨学科的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 7,
+          "answer": "accelerating",
+          "hint": "v. 加速",
+          "difficulty": "medium"
+        },
+        {
+          "id": 8,
+          "answer": "unprecedented",
+          "hint": "adj. 前所未有的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 9,
+          "answer": "advances",
+          "hint": "n. 进展",
+          "difficulty": "medium"
+        },
+        {
+          "id": 10,
+          "answer": "pathways",
+          "hint": "n. 路径",
+          "difficulty": "medium"
+        },
+        {
+          "id": 11,
+          "answer": "frontiers",
+          "hint": "n. 前沿",
+          "difficulty": "hard"
+        },
+        {
+          "id": 12,
+          "answer": "collaboration",
+          "hint": "n. 合作",
+          "difficulty": "medium"
+        },
+        {
+          "id": 13,
+          "answer": "benefits",
+          "hint": "v. 惠及；有益于",
+          "difficulty": "medium"
+        },
+        {
+          "id": 14,
+          "answer": "prioritizes",
+          "hint": "v. 优先考虑",
+          "difficulty": "hard"
+        },
+        {
+          "id": 15,
+          "answer": "initiative",
+          "hint": "n. 倡议；行动",
+          "difficulty": "medium"
+        },
+        {
+          "id": 16,
+          "answer": "jointly",
+          "hint": "adv. 共同地",
+          "difficulty": "medium"
+        },
+        {
+          "id": 17,
+          "answer": "showcasing",
+          "hint": "v. 展示",
+          "difficulty": "hard"
+        },
+        {
+          "id": 18,
+          "answer": "breakthroughs",
+          "hint": "n. 突破",
+          "difficulty": "medium"
+        },
+        {
+          "id": 19,
+          "answer": "spectrum",
+          "hint": "n. 范围；光谱",
+          "difficulty": "hard"
+        },
+        {
+          "id": 20,
+          "answer": "precision",
+          "hint": "n. 精准",
+          "difficulty": "medium"
+        },
+        {
+          "id": 21,
+          "answer": "governance",
+          "hint": "n. 治理",
+          "difficulty": "hard"
+        },
+        {
+          "id": 22,
+          "answer": "platform",
+          "hint": "n. 平台",
+          "difficulty": "easy"
+        },
+        {
+          "id": 23,
+          "answer": "exchange",
+          "hint": "v. 交流",
+          "difficulty": "easy"
+        },
+        {
+          "id": 24,
+          "answer": "deepen",
+          "hint": "v. 深化",
+          "difficulty": "medium"
+        }
+      ],
+      "fullText": "Themed \"Life Science: Openness, Integration and Innovation,\" the 2026 World Life Science Conference opened at the Guangzhou Baiyun International Convention Center on Saturday.\nOpening ceremony of the 2026 World Life Science Conference at the Guangzhou Baiyun International Convention Center, November 28, 2026. /2026 World Life Science Conference\nLife sciences help humanity understand the essence of life and safeguard human health, and also provide key support for addressing challenges in global health, food, environment, energy, and other fields, said Chong Kang, one of the organizing committee chairs of the conference and the rotating chairman of the China Union of Life Science Societies, at the opening ceremony.\nAs interdisciplinary integration continues to deepen, emerging technologies such as artificial intelligence (AI) and big data are further accelerating this trend, creating unprecedented opportunities for the life sciences, Chong said.\nThe conference aims to share the latest advances in life sciences and explore new pathways for scientific and technological innovation. Chong expressed hope that the event would bring together researchers and experts from around the world to explore the frontiers of life sciences, promote open collaboration, and ensure that scientific research helps safeguard human health and benefits people across the globe.\nNi Zhiyu, a member of the Leading Party Member Group and secretary of the Secretariat of the China Association for Science and Technology, said in her address that China attaches great importance to the development of life sciences, prioritizes the protection of public health as a key national strategy, and has made major strategic decisions and arrangements to advance the Healthy China initiative.\nThe conference, held from November 28 to 30, is jointly hosted by the China Union of Life Science Societies and Sun Yat-sen University. The conference will feature 11 high-level keynote speeches showcasing cutting-edge breakthroughs across life sciences. Thirty-seven sub-forums will cover a broad spectrum of topics, ranging from gene editing and AI-powered precision medicine to public health systems and large health governance.\nIt serves as an important platform for the global life sciences community to exchange cutting-edge findings and deepen open cooperation.",
+      "fullTextCn": "以“生命科学：开放、融合、创新”为主题的2026年世界生命科学大会于周六在广州白云国际会议中心开幕。2026年11月28日，2026年世界生命科学大会开幕式在广州白云国际会议中心举行。/2026年世界生命科学大会\n大会组委会主席之一、中国生命科学学会联合体轮值主席种康在开幕式上表示，生命科学帮助人类理解生命的本质、保障人类健康，也为应对全球健康、粮食、环境、能源等领域的挑战提供关键支撑。种康说，随着跨学科融合不断深化，人工智能（AI）和大数据等新兴技术正在进一步加速这一趋势，为生命科学创造了前所未有的机遇。本次大会旨在分享生命科学的最新进展，探索科技创新的新路径。\n\n种康表示，希望此次活动能汇聚来自世界各地的研究人员和专家，共同探索生命科学的前沿，促进开放合作，确保科学研究有助于保障人类健康并惠及全球人民。中国科学技术协会党组成员、书记处书记倪志宇在致辞中表示，中国高度重视生命科学的发展，将保护公众健康作为国家战略重点，并已作出重大战略决策和部署，推进健康中国行动。本次大会于11月28日至30日举行，由中国生命科学学会联合体和中山大学共同主办。大会将举办11场高水平主题演讲，展示生命科学领域的前沿突破。37个分论坛将涵盖广泛议题，从基因编辑和人工智能驱动的精准医学到公共卫生体系和大健康治理。\n\n它是全球生命科学界交流前沿发现、深化开放合作的重要平台。"
+    }
+  ]
+}
