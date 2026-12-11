@@ -1,0 +1,816 @@
+{
+  "date": "2026-12-11",
+  "articles": [
+    {
+      "id": 1,
+      "category": "technology",
+      "source": "CGTN",
+      "sourceUrl": "https://news.cgtn.com/news/2026-12-09/China-s-advanced-heavy-ion-accelerator-begins-operation-1SJXxl0u7Ru/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=Tech&Sci",
+      "title": "China's advanced heavy-ion accelerator begins operation",
+      "titleCn": "中国先进重离子加速器开始运行",
+      "summary": "China's advanced heavy-ion accelerator begins operation",
+      "summaryCn": "中国高能重离子加速器装置（HIAF）在广东惠州通过国家验收并正式投入运行，标志着中国在物质基本构成研究领域迈出重要一步，并将推动核物理、核能、医学和聚变研究等多学科应用。",
+      "wordCount": 450,
+      "paragraphs": [
+        {
+          "en": "Researchers work in the High Intensity Heavy-ion Accelerator Facility, Huizhou City, Guangdong Province, south China. /CMG\nChina's High Intensity Heavy-ion Accelerator Facility (HIAF) officially entered operation on Wednesday after passing national {{8}}, marking a {{0}} in the country's efforts to advance research into the {{1}} building blocks of matter. Located in Huizhou, south China's Guangdong Province, the large-scale scientific facility is equipped with the world's highest pulsed heavy-ion beam {{2}} and the most {{3}} ring {{4}}. It will enable scientists to {{5}} the limits of atomic {{13}}, {{6}} nuclear processes that occur in stars and advance nuclear energy development and {{7}} applications. A national acceptance committee said the Institute of Modern Physics (IMP) under the Chinese Academy of Sciences, which built and operates the facility, completed all construction tasks approved by the National Development and Reform Commission to a high standard. All targets were met or {{9}}, with the facility's {{10}} performance reaching the internationally advanced level, according to the committee.",
+          "cn": "研究人员在中国南方广东省惠州市的高能重离子加速器装置（HIAF）内工作。/CMG\n中国高能重离子加速器装置（HIAF）于周三通过国家验收后正式投入运行，标志着中国在推进物质基本构成研究方面迈出里程碑式的一步。该大型科学设施位于中国南方广东省惠州市，配备世界上脉冲重离子束流强度最高的装置和最精确的环形谱仪。它将使科学家能够探索原子核的极限，研究恒星中发生的核过程，并推动核能发展和多学科应用。国家验收委员会表示，该设施由中国科学院近代物理研究所（IMP）建造和运营，已高标准完成国家发展和改革委员会批准的所有建设任务。委员会表示，所有目标均已达到或超过，设施整体性能达到国际先进水平。"
+        },
+        {
+          "en": "As a key national mega-science project, HIAF successfully generated its first beam in October 2025 after seven years of construction. Since trial operations began in July 2026, the facility has {{11}} strong performances and a {{12}} output of high-level results, IMP said. Using its high-intensity beams, researchers measured the masses of 35 short-lived nuclei in the proton-rich rare-earth region in four days – the first precise measurements in that region in 20 years – and {{14}} the rare nuclide hafnium-153. The team also {{15}} fermium-242, a short-lived isotope whose identification had been {{16}} for five decades. \"These early results show that HIAF can combine high intensity, high energy and high precision,\" said Yang Jiancheng, {{17}} director of IMP and chief engineer of the project. \"That opens new opportunities to explore the deeper structure of matter.\"\nThe researchers also used HIAF's xenon beam to test a new approach to heavy-ion-driven fusion, which could open a new path toward practical fusion energy.",
+          "cn": "作为国家重大科技项目，HIAF经过七年建设，于2025年10月成功产生首束束流。IMP表示，自2026年7月开始试运行以来，该设施表现出强劲性能并稳定产出高水平成果。利用其高强度束流，研究人员在四天内测量了质子富集稀土区35个短寿命核的质量——这是20年来该区域的首次精确测量——并识别出稀有核素铪-153。该团队还合成了镄-242，这是一种短寿命同位素，其身份五十年来一直存在争议。“这些早期结果表明，HIAF能够将高强度、高能量和高精度结合起来，”IMP副所长、项目总工程师杨建成说。“这为探索物质更深层次的结构开辟了新机遇。”\n研究人员还使用HIAF的氙束流测试了一种重离子驱动聚变的新方法，这可能为实用聚变能源开辟新路径。"
+        },
+        {
+          "en": "Experiments also showed that heavy-ion-driven muon imaging is {{18}}, which could one day support {{19}} testing of large objects and safety {{20}} of special nuclear materials. Core HIAF technologies have already been applied to a new generation of medical heavy-ion accelerators. An alpha medical isotope production {{21}} facility and the world's first large-scale heavy-ion microporous membrane irradiation facility are under construction using technologies developed for HIAF. IMP said the facility can also support radiation testing of entire spacecraft and satellites, promote industrial muon imaging and back {{22}} fusion research. With its formal launch, HIAF will invite researchers from around the world to apply for access to its beam time and engage in {{23}} work. It will also open wider to enterprises and pursue collaborative research on strategic emerging industries.",
+          "cn": "实验还表明，重离子驱动μ子成像是可行的，有朝一日可能支持大型物体的无损检测和特殊核材料的安全检查。HIAF的核心技术已应用于新一代医用重离子加速器。利用为HIAF开发的技术，一个α医用同位素生产示范设施和世界上首个大型重离子微孔膜辐照设施正在建设中。IMP表示，该设施还可支持整个航天器和卫星的辐射测试，促进工业μ子成像并支持前沿聚变研究。随着正式启动，HIAF将邀请世界各地的研究人员申请使用其束流时间并开展合作工作。它还将向企业更广泛地开放，并开展战略性新兴产业的合作研究。"
+        }
+      ],
+      "blanks": [
+        {
+          "id": 0,
+          "answer": "milestone",
+          "hint": "n. 里程碑",
+          "difficulty": "medium"
+        },
+        {
+          "id": 1,
+          "answer": "fundamental",
+          "hint": "adj. 基本的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 2,
+          "answer": "intensity",
+          "hint": "n. 强度",
+          "difficulty": "medium"
+        },
+        {
+          "id": 3,
+          "answer": "precise",
+          "hint": "adj. 精确的",
+          "difficulty": "easy"
+        },
+        {
+          "id": 4,
+          "answer": "spectrometer",
+          "hint": "n. 光谱仪",
+          "difficulty": "hard"
+        },
+        {
+          "id": 5,
+          "answer": "explore",
+          "hint": "v. 探索",
+          "difficulty": "easy"
+        },
+        {
+          "id": 6,
+          "answer": "investigate",
+          "hint": "v. 调查",
+          "difficulty": "medium"
+        },
+        {
+          "id": 7,
+          "answer": "multidisciplinary",
+          "hint": "adj. 多学科的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 8,
+          "answer": "acceptance",
+          "hint": "n. 验收",
+          "difficulty": "medium"
+        },
+        {
+          "id": 9,
+          "answer": "exceeded",
+          "hint": "v. 超过",
+          "difficulty": "medium"
+        },
+        {
+          "id": 10,
+          "answer": "overall",
+          "hint": "adj. 整体的",
+          "difficulty": "easy"
+        },
+        {
+          "id": 11,
+          "answer": "demonstrated",
+          "hint": "v. 展示",
+          "difficulty": "medium"
+        },
+        {
+          "id": 12,
+          "answer": "steady",
+          "hint": "adj. 稳定的",
+          "difficulty": "easy"
+        },
+        {
+          "id": 13,
+          "answer": "nuclei",
+          "hint": "n. 核",
+          "difficulty": "medium"
+        },
+        {
+          "id": 14,
+          "answer": "identified",
+          "hint": "v. 识别",
+          "difficulty": "medium"
+        },
+        {
+          "id": 15,
+          "answer": "synthesized",
+          "hint": "v. 合成",
+          "difficulty": "hard"
+        },
+        {
+          "id": 16,
+          "answer": "disputed",
+          "hint": "v. 有争议的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 17,
+          "answer": "deputy",
+          "hint": "n. 副手",
+          "difficulty": "medium"
+        },
+        {
+          "id": 18,
+          "answer": "feasible",
+          "hint": "adj. 可行的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 19,
+          "answer": "nondestructive",
+          "hint": "adj. 无损的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 20,
+          "answer": "inspection",
+          "hint": "n. 检查",
+          "difficulty": "medium"
+        },
+        {
+          "id": 21,
+          "answer": "demonstration",
+          "hint": "n. 示范",
+          "difficulty": "medium"
+        },
+        {
+          "id": 22,
+          "answer": "frontier",
+          "hint": "n. 前沿",
+          "difficulty": "medium"
+        },
+        {
+          "id": 23,
+          "answer": "collaborative",
+          "hint": "adj. 合作的",
+          "difficulty": "hard"
+        }
+      ],
+      "fullText": "Researchers work in the High Intensity Heavy-ion Accelerator Facility, Huizhou City, Guangdong Province, south China. /CMG\nChina's High Intensity Heavy-ion Accelerator Facility (HIAF) officially entered operation on Wednesday after passing national acceptance, marking a milestone in the country's efforts to advance research into the fundamental building blocks of matter.\nLocated in Huizhou, south China's Guangdong Province, the large-scale scientific facility is equipped with the world's highest pulsed heavy-ion beam intensity and the most precise ring spectrometer. It will enable scientists to explore the limits of atomic nuclei, investigate nuclear processes that occur in stars and advance nuclear energy development and multidisciplinary applications.\nA national acceptance committee said the Institute of Modern Physics (IMP) under the Chinese Academy of Sciences, which built and operates the facility, completed all construction tasks approved by the National Development and Reform Commission to a high standard.\nAll targets were met or exceeded, with the facility's overall performance reaching the internationally advanced level, according to the committee.\nAs a key national mega-science project, HIAF successfully generated its first beam in October 2025 after seven years of construction. Since trial operations began in July 2026, the facility has demonstrated strong performances and a steady output of high-level results, IMP said.\nUsing its high-intensity beams, researchers measured the masses of 35 short-lived nuclei in the proton-rich rare-earth region in four days – the first precise measurements in that region in 20 years – and identified the rare nuclide hafnium-153. The team also synthesized fermium-242, a short-lived isotope whose identification had been disputed for five decades.\n\"These early results show that HIAF can combine high intensity, high energy and high precision,\" said Yang Jiancheng, deputy director of IMP and chief engineer of the project. \"That opens new opportunities to explore the deeper structure of matter.\"\nThe researchers also used HIAF's xenon beam to test a new approach to heavy-ion-driven fusion, which could open a new path toward practical fusion energy. Experiments also showed that heavy-ion-driven muon imaging is feasible, which could one day support nondestructive testing of large objects and safety inspection of special nuclear materials.\nCore HIAF technologies have already been applied to a new generation of medical heavy-ion accelerators. An alpha medical isotope production demonstration facility and the world's first large-scale heavy-ion microporous membrane irradiation facility are under construction using technologies developed for HIAF.\nIMP said the facility can also support radiation testing of entire spacecraft and satellites, promote industrial muon imaging and back frontier fusion research.\nWith its formal launch, HIAF will invite researchers from around the world to apply for access to its beam time and engage in collaborative work. It will also open wider to enterprises and pursue collaborative research on strategic emerging industries.",
+      "fullTextCn": "研究人员在中国南方广东省惠州市的高能重离子加速器装置（HIAF）内工作。/CMG\n中国高能重离子加速器装置（HIAF）于周三通过国家验收后正式投入运行，标志着中国在推进物质基本构成研究方面迈出里程碑式的一步。该大型科学设施位于中国南方广东省惠州市，配备世界上脉冲重离子束流强度最高的装置和最精确的环形谱仪。它将使科学家能够探索原子核的极限，研究恒星中发生的核过程，并推动核能发展和多学科应用。国家验收委员会表示，该设施由中国科学院近代物理研究所（IMP）建造和运营，已高标准完成国家发展和改革委员会批准的所有建设任务。委员会表示，所有目标均已达到或超过，设施整体性能达到国际先进水平。\n\n作为国家重大科技项目，HIAF经过七年建设，于2025年10月成功产生首束束流。IMP表示，自2026年7月开始试运行以来，该设施表现出强劲性能并稳定产出高水平成果。利用其高强度束流，研究人员在四天内测量了质子富集稀土区35个短寿命核的质量——这是20年来该区域的首次精确测量——并识别出稀有核素铪-153。该团队还合成了镄-242，这是一种短寿命同位素，其身份五十年来一直存在争议。“这些早期结果表明，HIAF能够将高强度、高能量和高精度结合起来，”IMP副所长、项目总工程师杨建成说。“这为探索物质更深层次的结构开辟了新机遇。”\n研究人员还使用HIAF的氙束流测试了一种重离子驱动聚变的新方法，这可能为实用聚变能源开辟新路径。\n\n实验还表明，重离子驱动μ子成像是可行的，有朝一日可能支持大型物体的无损检测和特殊核材料的安全检查。HIAF的核心技术已应用于新一代医用重离子加速器。利用为HIAF开发的技术，一个α医用同位素生产示范设施和世界上首个大型重离子微孔膜辐照设施正在建设中。IMP表示，该设施还可支持整个航天器和卫星的辐射测试，促进工业μ子成像并支持前沿聚变研究。随着正式启动，HIAF将邀请世界各地的研究人员申请使用其束流时间并开展合作工作。它还将向企业更广泛地开放，并开展战略性新兴产业的合作研究。"
+    },
+    {
+      "id": 2,
+      "category": "society",
+      "source": "CGTN",
+      "sourceUrl": "https://news.cgtn.com/news/2026-11-29/China-s-first-complete-southern-mammoth-skull-found-in-Qinghai-1St7QiO7jva/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=Tech&Sci",
+      "title": "China's first complete southern mammoth skull found in Qinghai",
+      "titleCn": "中国首次在青海发现完整的南方猛犸象头骨",
+      "summary": "China's first complete southern mammoth skull found in Qinghai",
+      "summaryCn": "研究人员在青海省共和县发现中国首个完整的南方猛犸象头骨，距今约130万至200万年，为研究该物种演化和青藏高原地质历史提供了宝贵材料。",
+      "wordCount": 394,
+      "paragraphs": [
+        {
+          "en": "Researchers in northwest China's Qinghai Province have discovered the country's first {{0}} southern mammoth skull, Xinhua reported on November 28, citing the provincial natural resources department. The skull is {{1}} to be between 1.3 million and 2 million years old and {{2}} complete upper and lower rows of teeth. Previous southern mammoth finds in China consisted mainly of {{3}} molars, tusks and {{4}} of lower jaws. The newly discovered skull could give researchers their first {{5}} to {{6}} {{7}} {{8}} from East Asia and Western Europe at the same stage of the species' {{9}}, said Pan Tong, chief scientist at the Bureau of Geology and Mineral Exploration and Development of Qinghai Province. Such a comparison could help researchers test the {{10}} that southern mammoths {{11}} west to east across Eurasia and {{12}} when they reached the northeastern edge of the Qinghai-Xizang Plateau, Pan said.",
+          "cn": "据新华社11月28日援引青海省自然资源厅的消息报道，中国西北部青海省的研究人员发现了中国首个完整的南方猛犸象头骨。该头骨估计有130万至200万年的历史，并保存了完整的上下两排牙齿。此前在中国发现的南方猛犸象化石主要包括孤立的臼齿、象牙和下颌骨碎片。青海省地质矿产勘查开发局首席科学家潘彤表示，新发现的头骨可能使研究人员首次有机会直接比较处于同一进化阶段的东亚和西欧标本。潘彤说，这种比较可以帮助研究人员检验南方猛犸象从西向东横跨欧亚大陆传播的理论，并确定它们何时到达青藏高原东北边缘。"
+        },
+        {
+          "en": "A team from Qinghai's provincial geological survey institute discovered the fossil on August 7 in Gonghe County, Hainan Tibetan Autonomous Prefecture. While examining rock layers in the Gonghe Basin, the researchers {{13}} a bone fragment about 15 centimeters long on a desert cliff face. As they carefully cleared away the {{14}} material, a skull measuring 75 centimeters long and 70 centimeters wide {{15}}, along with tusks reaching 175 centimeters in length. The team described the skull as well {{16}}, with manageable cracks. The Institute of Vertebrate Paleontology and Paleoanthropology of the Chinese Academy of Sciences {{17}} the specimen as a southern mammoth dating to the Early Pleistocene.",
+          "cn": "青海省地质调查院的一个团队于8月7日在海南藏族自治州共和县发现了这块化石。在检查共和盆地的岩层时，研究人员在沙漠悬崖面上发现了一块约15厘米长的骨头碎片。当他们小心地清除周围物质时，一个长75厘米、宽70厘米的头骨露了出来，同时还有长达175厘米的象牙。该团队称头骨保存完好，裂缝可控。中国科学院古脊椎动物与古人类研究所将该标本鉴定为早更新世的南方猛犸象。"
+        },
+        {
+          "en": "The species was among the large elephant relatives {{18}} of Eurasia at the time and grew larger than the woolly mammoth of the Late Pleistocene, Pan said. The skull also offers clues to the plateau's geological history. Researchers know which rock layer contained the fossil and have a {{19}} estimate of its age. This provides a {{20}} point for narrowing down when a period of tectonic activity known as the Gonghe Movement occurred along the plateau's northeastern edge, Pan said. The specimen meets China's {{21}} for first-class national fossil protection, said Zhang Hailong, who leads the research team.",
+          "cn": "潘彤说，该物种是当时欧亚大陆特有的大型象类近亲之一，体型比晚更新世的真猛犸象更大。该头骨还为高原的地质历史提供了线索。研究人员知道化石出自哪一岩层，并对其年龄有可靠的估计。潘彤说，这为缩小高原东北边缘一次被称为共和运动的构造活动发生的时间范围提供了参考点。研究团队负责人张海龙说，该标本符合中国国家一级化石保护的标准。"
+        },
+        {
+          "en": "Pending approval, the team plans to {{22}} the skull, conduct 3D scans and carry out further tests to learn more about how the plateau's ecosystems have changed over time. Zhang said preserving the specimen would remain the {{23}} as research and public outreach move forward.",
+          "cn": "该团队计划在获得批准后修复头骨，进行3D扫描，并开展进一步测试，以更多地了解高原生态系统随时间的变化。张海龙表示，随着研究和公众宣传的推进，保护标本仍将是首要任务。"
+        }
+      ],
+      "blanks": [
+        {
+          "id": 0,
+          "answer": "complete",
+          "hint": "adj. 完整的",
+          "difficulty": "easy"
+        },
+        {
+          "id": 1,
+          "answer": "estimated",
+          "hint": "v. 估计",
+          "difficulty": "medium"
+        },
+        {
+          "id": 2,
+          "answer": "preserves",
+          "hint": "v. 保存",
+          "difficulty": "medium"
+        },
+        {
+          "id": 3,
+          "answer": "isolated",
+          "hint": "adj. 孤立的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 4,
+          "answer": "fragments",
+          "hint": "n. 碎片",
+          "difficulty": "medium"
+        },
+        {
+          "id": 5,
+          "answer": "opportunity",
+          "hint": "n. 机会",
+          "difficulty": "easy"
+        },
+        {
+          "id": 6,
+          "answer": "directly",
+          "hint": "adv. 直接地",
+          "difficulty": "easy"
+        },
+        {
+          "id": 7,
+          "answer": "compare",
+          "hint": "v. 比较",
+          "difficulty": "easy"
+        },
+        {
+          "id": 8,
+          "answer": "specimens",
+          "hint": "n. 标本",
+          "difficulty": "medium"
+        },
+        {
+          "id": 9,
+          "answer": "evolution",
+          "hint": "n. 进化",
+          "difficulty": "medium"
+        },
+        {
+          "id": 10,
+          "answer": "theory",
+          "hint": "n. 理论",
+          "difficulty": "easy"
+        },
+        {
+          "id": 11,
+          "answer": "spread",
+          "hint": "v. 传播",
+          "difficulty": "easy"
+        },
+        {
+          "id": 12,
+          "answer": "determine",
+          "hint": "v. 确定",
+          "difficulty": "medium"
+        },
+        {
+          "id": 13,
+          "answer": "spotted",
+          "hint": "v. 发现",
+          "difficulty": "medium"
+        },
+        {
+          "id": 14,
+          "answer": "surrounding",
+          "hint": "adj. 周围的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 15,
+          "answer": "emerged",
+          "hint": "v. 出现",
+          "difficulty": "medium"
+        },
+        {
+          "id": 16,
+          "answer": "preserved",
+          "hint": "adj. 保存完好的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 17,
+          "answer": "identified",
+          "hint": "v. 鉴定",
+          "difficulty": "medium"
+        },
+        {
+          "id": 18,
+          "answer": "characteristic",
+          "hint": "adj. 特有的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 19,
+          "answer": "reliable",
+          "hint": "adj. 可靠的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 20,
+          "answer": "reference",
+          "hint": "n. 参考",
+          "difficulty": "easy"
+        },
+        {
+          "id": 21,
+          "answer": "criteria",
+          "hint": "n. 标准",
+          "difficulty": "hard"
+        },
+        {
+          "id": 22,
+          "answer": "restore",
+          "hint": "v. 修复",
+          "difficulty": "medium"
+        },
+        {
+          "id": 23,
+          "answer": "priority",
+          "hint": "n. 优先事项",
+          "difficulty": "medium"
+        }
+      ],
+      "fullText": "Researchers in northwest China's Qinghai Province have discovered the country's first complete southern mammoth skull, Xinhua reported on November 28, citing the provincial natural resources department. The skull is estimated to be between 1.3 million and 2 million years old and preserves complete upper and lower rows of teeth.\nPrevious southern mammoth finds in China consisted mainly of isolated molars, tusks and fragments of lower jaws. The newly discovered skull could give researchers their first opportunity to directly compare specimens from East Asia and Western Europe at the same stage of the species' evolution, said Pan Tong, chief scientist at the Bureau of Geology and Mineral Exploration and Development of Qinghai Province.\nSuch a comparison could help researchers test the theory that southern mammoths spread west to east across Eurasia and determine when they reached the northeastern edge of the Qinghai-Xizang Plateau, Pan said.\nA team from Qinghai's provincial geological survey institute discovered the fossil on August 7 in Gonghe County, Hainan Tibetan Autonomous Prefecture. While examining rock layers in the Gonghe Basin, the researchers spotted a bone fragment about 15 centimeters long on a desert cliff face. As they carefully cleared away the surrounding material, a skull measuring 75 centimeters long and 70 centimeters wide emerged, along with tusks reaching 175 centimeters in length. The team described the skull as well preserved, with manageable cracks.\nThe Institute of Vertebrate Paleontology and Paleoanthropology of the Chinese Academy of Sciences identified the specimen as a southern mammoth dating to the Early Pleistocene. The species was among the large elephant relatives characteristic of Eurasia at the time and grew larger than the woolly mammoth of the Late Pleistocene, Pan said.\nThe skull also offers clues to the plateau's geological history. Researchers know which rock layer contained the fossil and have a reliable estimate of its age. This provides a reference point for narrowing down when a period of tectonic activity known as the Gonghe Movement occurred along the plateau's northeastern edge, Pan said.\nThe specimen meets China's criteria for first-class national fossil protection, said Zhang Hailong, who leads the research team. Pending approval, the team plans to restore the skull, conduct 3D scans and carry out further tests to learn more about how the plateau's ecosystems have changed over time. Zhang said preserving the specimen would remain the priority as research and public outreach move forward.",
+      "fullTextCn": "据新华社11月28日援引青海省自然资源厅的消息报道，中国西北部青海省的研究人员发现了中国首个完整的南方猛犸象头骨。该头骨估计有130万至200万年的历史，并保存了完整的上下两排牙齿。此前在中国发现的南方猛犸象化石主要包括孤立的臼齿、象牙和下颌骨碎片。青海省地质矿产勘查开发局首席科学家潘彤表示，新发现的头骨可能使研究人员首次有机会直接比较处于同一进化阶段的东亚和西欧标本。潘彤说，这种比较可以帮助研究人员检验南方猛犸象从西向东横跨欧亚大陆传播的理论，并确定它们何时到达青藏高原东北边缘。\n\n青海省地质调查院的一个团队于8月7日在海南藏族自治州共和县发现了这块化石。在检查共和盆地的岩层时，研究人员在沙漠悬崖面上发现了一块约15厘米长的骨头碎片。当他们小心地清除周围物质时，一个长75厘米、宽70厘米的头骨露了出来，同时还有长达175厘米的象牙。该团队称头骨保存完好，裂缝可控。中国科学院古脊椎动物与古人类研究所将该标本鉴定为早更新世的南方猛犸象。\n\n潘彤说，该物种是当时欧亚大陆特有的大型象类近亲之一，体型比晚更新世的真猛犸象更大。该头骨还为高原的地质历史提供了线索。研究人员知道化石出自哪一岩层，并对其年龄有可靠的估计。潘彤说，这为缩小高原东北边缘一次被称为共和运动的构造活动发生的时间范围提供了参考点。研究团队负责人张海龙说，该标本符合中国国家一级化石保护的标准。\n\n该团队计划在获得批准后修复头骨，进行3D扫描，并开展进一步测试，以更多地了解高原生态系统随时间的变化。张海龙表示，随着研究和公众宣传的推进，保护标本仍将是首要任务。"
+    },
+    {
+      "id": 3,
+      "category": "technology",
+      "source": "ECNS",
+      "sourceUrl": "http://www.ecns.cn/cns-wire/2026-12-11/detail-ihfnvnhe3784851.shtml",
+      "title": "Chinese team develops 'breathing' plastic that uses CO2 to trigger recycling",
+      "titleCn": "中国团队研发出利用二氧化碳触发回收的“呼吸”塑料",
+      "summary": "A Chinese research team has developed a dynamic plastic that absorbs carbon dioxide and breaks down spontaneously into small molecules, offering a new route to low-carbon plastic recycling.",
+      "summaryCn": "中国研究团队开发出一种动态塑料，在正常使用时保持稳定，暴露于二氧化碳时可自发降解为小分子，为低碳塑料回收提供了新途径。",
+      "wordCount": 361,
+      "paragraphs": [
+        {
+          "en": "(ECNS) -- A Chinese research team has developed a {{0}} plastic that absorbs carbon dioxide and breaks down {{1}} into small {{2}}, offering a new route to low-carbon plastic recycling. Created by researchers at the Feringa Nobel Prize Scientist Joint Research Center at East China University of Science and Technology, the material stays {{3}} stable in everyday use but {{4}} when exposed to carbon dioxide. The findings appeared in the journal Science on Dec. 11 Beijing time. Plastic recycling supports China's carbon-peaking and carbon-neutrality goals.",
+          "cn": "（中新社）——中国研究团队开发出一种动态塑料，能够吸收二氧化碳并自发分解为小分子，为低碳塑料回收提供了一条新路径。该材料由华东理工大学费林加诺贝尔奖科学家联合研究中心的研究人员创制，在日常使用中保持机械稳定，但暴露于二氧化碳时会解聚。研究结果于北京时间12月11日发表在《科学》期刊上。塑料回收助力中国的碳达峰和碳中和目标。"
+        },
+        {
+          "en": "Conventional methods—including high-temperature {{6}} and {{7}} separation—often use heavy energy, and in some cases the environmental cost of breaking down plastics {{8}} the value of recovered material. A key hurdle is what researchers call a \"{{9}} trap\" in common {{10}}: Once formed, they are highly stable and often take large energy inputs to break back down into raw building blocks. The team took a different tack, designing and {{11}} a dynamic plastic at the {{12}} level. The material performs like {{5}} plastic under normal conditions, keeping stable mechanical properties. Once {{13}} for recycling, exposure to carbon dioxide at roughly {{14}} pressure {{15}} internal depolymerization, breaking it into cyclic small-molecule building blocks under mild conditions.",
+          "cn": "传统方法——包括高温热解和溶剂分离——往往消耗大量能源，在某些情况下，分解塑料的环境成本超过了回收材料的价值。一个关键障碍是研究人员所称的常见聚合物中的“热力学陷阱”：一旦形成，它们就高度稳定，通常需要大量能量输入才能分解回原始构建单元。该团队采取了不同的策略，在分子层面设计和合成了一种动态塑料。该材料在正常条件下表现如同传统塑料，保持稳定的机械性能。一旦废弃用于回收，在约大气压力下暴露于二氧化碳会触发内部解聚，在温和条件下将其分解为环状小分子构建单元。"
+        },
+        {
+          "en": "The process needs neither {{16}} nor solvents, the study said. Researchers also proposed pairing the process with industrial carbon capture. High-concentration carbon dioxide from coal-fired power plants and waste-{{17}} plants could help trigger breakdown, linking plastic recycling with carbon capture and opening a path to carbon-negative plastic recycling. The work moves beyond standard plastic {{18}} by treating the material as a dynamic system that \"breathes\" in carbon dioxide to break down and potentially {{19}} later, offering a fresh angle on greener, low-carbon {{20}} manufacturing. Still, lab success does not guarantee industrial {{21}}.",
+          "cn": "研究称，该过程既不需要催化剂也不需要溶剂。研究人员还提出将该过程与工业碳捕集相结合。燃煤电厂和垃圾焚烧厂产生的高浓度二氧化碳可以帮助触发分解，将塑料回收与碳捕集联系起来，开辟了一条碳负性塑料回收的路径。这项工作超越了标准的塑料降解，将材料视为一个动态系统，它“呼吸”二氧化碳来分解，并有可能在之后重新组装，为更绿色、低碳的循环制造提供了新视角。尽管如此，实验室的成功并不保证工业推广。"
+        },
+        {
+          "en": "Qi Zhang, a professor at East China University of Science and Technology and one of the paper's {{22}} authors, said recycling plastic waste is a complex, multi-{{23}} effort, with a recycling chain no less {{24}} than the plastic manufacturing chain refined over more than a century. Current work focuses on {{25}} concepts, staying in touch with industry {{26}} and finding ways to move the technology onto {{27}} lines, Zhang said.",
+          "cn": "华东理工大学教授、该论文通讯作者之一张琦表示，回收塑料废弃物是一项复杂的、涉及多方利益相关者的工作，回收链的复杂程度不亚于经过一个多世纪完善的塑料制造链。张琦说，目前的工作集中在可行的概念上，与行业合作伙伴保持联系，并寻找将技术推向生产线的方法。"
+        }
+      ],
+      "blanks": [
+        {
+          "id": 0,
+          "answer": "dynamic",
+          "hint": "adj. 动态的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 1,
+          "answer": "spontaneously",
+          "hint": "adv. 自发地",
+          "difficulty": "hard"
+        },
+        {
+          "id": 2,
+          "answer": "molecules",
+          "hint": "n. 分子",
+          "difficulty": "medium"
+        },
+        {
+          "id": 3,
+          "answer": "mechanically",
+          "hint": "adv. 机械地",
+          "difficulty": "medium"
+        },
+        {
+          "id": 4,
+          "answer": "depolymerizes",
+          "hint": "v. 解聚",
+          "difficulty": "hard"
+        },
+        {
+          "id": 5,
+          "answer": "conventional",
+          "hint": "adj. 传统的",
+          "difficulty": "easy"
+        },
+        {
+          "id": 6,
+          "answer": "pyrolysis",
+          "hint": "n. 热解",
+          "difficulty": "hard"
+        },
+        {
+          "id": 7,
+          "answer": "solvent",
+          "hint": "n. 溶剂",
+          "difficulty": "medium"
+        },
+        {
+          "id": 8,
+          "answer": "outweighs",
+          "hint": "v. 超过",
+          "difficulty": "medium"
+        },
+        {
+          "id": 9,
+          "answer": "thermodynamic",
+          "hint": "adj. 热力学的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 10,
+          "answer": "polymers",
+          "hint": "n. 聚合物",
+          "difficulty": "medium"
+        },
+        {
+          "id": 11,
+          "answer": "synthesizing",
+          "hint": "v. 合成",
+          "difficulty": "hard"
+        },
+        {
+          "id": 12,
+          "answer": "molecular",
+          "hint": "adj. 分子的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 13,
+          "answer": "discarded",
+          "hint": "v. 丢弃",
+          "difficulty": "medium"
+        },
+        {
+          "id": 14,
+          "answer": "atmospheric",
+          "hint": "adj. 大气的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 15,
+          "answer": "triggers",
+          "hint": "v. 触发",
+          "difficulty": "easy"
+        },
+        {
+          "id": 16,
+          "answer": "catalysts",
+          "hint": "n. 催化剂",
+          "difficulty": "medium"
+        },
+        {
+          "id": 17,
+          "answer": "incineration",
+          "hint": "n. 焚烧",
+          "difficulty": "hard"
+        },
+        {
+          "id": 18,
+          "answer": "degradation",
+          "hint": "n. 降解",
+          "difficulty": "medium"
+        },
+        {
+          "id": 19,
+          "answer": "reassemble",
+          "hint": "v. 重新组装",
+          "difficulty": "medium"
+        },
+        {
+          "id": 20,
+          "answer": "circular",
+          "hint": "adj. 循环的",
+          "difficulty": "easy"
+        },
+        {
+          "id": 21,
+          "answer": "rollout",
+          "hint": "n. 推广",
+          "difficulty": "medium"
+        },
+        {
+          "id": 22,
+          "answer": "corresponding",
+          "hint": "adj. 通讯的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 23,
+          "answer": "stakeholder",
+          "hint": "n. 利益相关者",
+          "difficulty": "medium"
+        },
+        {
+          "id": 24,
+          "answer": "intricate",
+          "hint": "adj. 复杂的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 25,
+          "answer": "viable",
+          "hint": "adj. 可行的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 26,
+          "answer": "partners",
+          "hint": "n. 合作伙伴",
+          "difficulty": "easy"
+        },
+        {
+          "id": 27,
+          "answer": "production",
+          "hint": "n. 生产",
+          "difficulty": "easy"
+        }
+      ],
+      "fullText": "(ECNS) -- A Chinese research team has developed a dynamic plastic that absorbs carbon dioxide and breaks down spontaneously into small molecules, offering a new route to low-carbon plastic recycling.\nCreated by researchers at the Feringa Nobel Prize Scientist Joint Research Center at East China University of Science and Technology, the material stays mechanically stable in everyday use but depolymerizes when exposed to carbon dioxide. The findings appeared in the journal Science on Dec. 11 Beijing time.\nPlastic recycling supports China's carbon-peaking and carbon-neutrality goals. Conventional methods—including high-temperature pyrolysis and solvent separation—often use heavy energy, and in some cases the environmental cost of breaking down plastics outweighs the value of recovered material.\nA key hurdle is what researchers call a \"thermodynamic trap\" in common polymers: Once formed, they are highly stable and often take large energy inputs to break back down into raw building blocks.\nThe team took a different tack, designing and synthesizing a dynamic plastic at the molecular level.\nThe material performs like conventional plastic under normal conditions, keeping stable mechanical properties. Once discarded for recycling, exposure to carbon dioxide at roughly atmospheric pressure triggers internal depolymerization, breaking it into cyclic small-molecule building blocks under mild conditions.\nThe process needs neither catalysts nor solvents, the study said.\nResearchers also proposed pairing the process with industrial carbon capture. High-concentration carbon dioxide from coal-fired power plants and waste-incineration plants could help trigger breakdown, linking plastic recycling with carbon capture and opening a path to carbon-negative plastic recycling.\nThe work moves beyond standard plastic degradation by treating the material as a dynamic system that \"breathes\" in carbon dioxide to break down and potentially reassemble later, offering a fresh angle on greener, low-carbon circular manufacturing.\nStill, lab success does not guarantee industrial rollout.\nQi Zhang, a professor at East China University of Science and Technology and one of the paper's corresponding authors, said recycling plastic waste is a complex, multi-stakeholder effort, with a recycling chain no less intricate than the plastic manufacturing chain refined over more than a century.\nCurrent work focuses on viable concepts, staying in touch with industry partners and finding ways to move the technology onto production lines, Zhang said.",
+      "fullTextCn": "（中新社）——中国研究团队开发出一种动态塑料，能够吸收二氧化碳并自发分解为小分子，为低碳塑料回收提供了一条新路径。该材料由华东理工大学费林加诺贝尔奖科学家联合研究中心的研究人员创制，在日常使用中保持机械稳定，但暴露于二氧化碳时会解聚。研究结果于北京时间12月11日发表在《科学》期刊上。塑料回收助力中国的碳达峰和碳中和目标。\n\n传统方法——包括高温热解和溶剂分离——往往消耗大量能源，在某些情况下，分解塑料的环境成本超过了回收材料的价值。一个关键障碍是研究人员所称的常见聚合物中的“热力学陷阱”：一旦形成，它们就高度稳定，通常需要大量能量输入才能分解回原始构建单元。该团队采取了不同的策略，在分子层面设计和合成了一种动态塑料。该材料在正常条件下表现如同传统塑料，保持稳定的机械性能。一旦废弃用于回收，在约大气压力下暴露于二氧化碳会触发内部解聚，在温和条件下将其分解为环状小分子构建单元。\n\n研究称，该过程既不需要催化剂也不需要溶剂。研究人员还提出将该过程与工业碳捕集相结合。燃煤电厂和垃圾焚烧厂产生的高浓度二氧化碳可以帮助触发分解，将塑料回收与碳捕集联系起来，开辟了一条碳负性塑料回收的路径。这项工作超越了标准的塑料降解，将材料视为一个动态系统，它“呼吸”二氧化碳来分解，并有可能在之后重新组装，为更绿色、低碳的循环制造提供了新视角。尽管如此，实验室的成功并不保证工业推广。\n\n华东理工大学教授、该论文通讯作者之一张琦表示，回收塑料废弃物是一项复杂的、涉及多方利益相关者的工作，回收链的复杂程度不亚于经过一个多世纪完善的塑料制造链。张琦说，目前的工作集中在可行的概念上，与行业合作伙伴保持联系，并寻找将技术推向生产线的方法。"
+    },
+    {
+      "id": 4,
+      "category": "technology",
+      "source": "CGTN",
+      "sourceUrl": "https://news.cgtn.com/news/2026-12-02/AI-race-moves-beyond-models-to-infrastructure-and-governance-1SxDzUBPjFe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=Tech&Sci",
+      "title": "AI race moves beyond models to infrastructure and governance",
+      "titleCn": "人工智能竞赛超越模型，延伸至基础设施与治理",
+      "summary": "AI race moves beyond models to infrastructure and governance",
+      "summaryCn": "全球人工智能竞赛正从模型研发扩展到云基础设施、计算硬件和技术治理等新领域，AWS和英伟达的最新动态体现了这一转变。",
+      "wordCount": 356,
+      "paragraphs": [
+        {
+          "en": "The global artificial intelligence (AI) race is increasingly extending beyond the development of more powerful models, with cloud {{0}}, computing hardware and technology {{1}} {{2}} as new areas of competition. Developments at two major technology conferences in the United States this week {{3}} the shift. At AWS re:Invent 2026 in Las Vegas, Amazon Web Services CEO Matt Garman said in his Monday keynote that AI agents are becoming the cloud's new \"super users,\" transforming how computing resources are used. Unlike {{4}} applications that respond to human requests, AI agents can {{5}} {{6}} complex tasks, generate large volumes of {{7}} and interact with multiple systems, creating new demands for computing {{8}}, speed and security. AWS {{9}} a series of developments aimed at this shift, including its Trainium3SR AI {{10}} chip, Amazon Ergo open-weight model for software engineering and agentic workflows, and AWS Greenlight, a service designed to keep AI agents within defined operational {{11}}.",
+          "cn": "全球人工智能（AI）竞赛正日益超越开发更强大模型的范畴，云基础设施、计算硬件和技术治理正成为新的竞争领域。本周在美国举行的两场大型技术会议上的动态说明了这一转变。在拉斯维加斯举行的AWS re:Invent 2026大会上，亚马逊云科技首席执行官马特·加曼在周一的主题演讲中表示，AI智能体正成为云的新“超级用户”，改变着计算资源的使用方式。与响应人类请求的传统应用不同，AI智能体能够独立执行复杂任务、生成大量查询并与多个系统交互，对计算能力、速度和安全性提出了新的需求。AWS发布了一系列针对这一转变的进展，包括其Trainium3SR AI推理芯片、面向软件工程和智能体工作流的Amazon Ergo开放权重模型，以及旨在将AI智能体限制在既定操作边界内的AWS Greenlight服务。"
+        },
+        {
+          "en": "The company also announced an expanded {{12}} with OpenAI to help businesses build and {{13}} AI systems more {{14}}. Meanwhile, NVIDIA's GTC conference in Washington, running from November 30 to December 3, is bringing together technology developers, researchers, industry representatives and {{15}}. Its agenda covers open models, AI factories, physical AI and high-performance computing, {{16}} the growing links between technological development and public policy. On Monday, NVIDIA announced a space-computing platform developed with SpaceX. Its Kyber Galaxy system is designed to bring AI computing into orbit, where it could process satellite data closer to its source and support applications such as climate monitoring and disaster response.",
+          "cn": "该公司还宣布扩大与OpenAI的合作，帮助企业更安全地构建和部署AI系统。与此同时，英伟达于11月30日至12月3日在华盛顿举行的GTC大会汇聚了技术开发者、研究人员、行业代表和政策制定者。其议程涵盖开放模型、AI工厂、物理AI和高性能计算，反映出技术发展与公共政策之间日益紧密的联系。周一，英伟达宣布与SpaceX合作开发了一个太空计算平台。其Kyber Galaxy系统旨在将AI计算带入轨道，在那里可以更靠近数据源头处理卫星数据，并支持气候监测和灾害响应等应用。"
+        },
+        {
+          "en": "The announcement highlights how the boundaries of AI infrastructure are expanding beyond conventional data centers. The policy dimension is also becoming more {{17}}. On the same day, NVIDIA CEO Jensen Huang faced closed-door questioning by US lawmakers over national security concerns related to advanced AI chips and export controls, according to Reuters. Together, these developments point to a broader {{18}} in the AI race. The competition is no longer solely about building smarter models, but also about who can provide the computing power, secure deployment systems and {{19}} frameworks needed to put AI to work at scale.",
+          "cn": "这一公告凸显了AI基础设施的边界正超越传统数据中心而扩展。政策层面的因素也日益突出。据路透社报道，同一天，英伟达首席执行官黄仁勋因涉及先进AI芯片和出口管制的国家安全担忧，接受了美国议员的闭门质询。综合来看，这些动态表明AI竞赛正在发生更广泛的转变。竞争不再仅仅是构建更智能的模型，还在于谁能提供大规模应用AI所需的计算能力、安全部署系统和监管框架。"
+        }
+      ],
+      "blanks": [
+        {
+          "id": 0,
+          "answer": "infrastructure",
+          "hint": "n. 基础设施",
+          "difficulty": "medium"
+        },
+        {
+          "id": 1,
+          "answer": "governance",
+          "hint": "n. 治理",
+          "difficulty": "medium"
+        },
+        {
+          "id": 2,
+          "answer": "emerging",
+          "hint": "v. 涌现；出现",
+          "difficulty": "medium"
+        },
+        {
+          "id": 3,
+          "answer": "illustrate",
+          "hint": "v. 说明；表明",
+          "difficulty": "medium"
+        },
+        {
+          "id": 4,
+          "answer": "conventional",
+          "hint": "adj. 传统的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 5,
+          "answer": "independently",
+          "hint": "adv. 独立地",
+          "difficulty": "easy"
+        },
+        {
+          "id": 6,
+          "answer": "execute",
+          "hint": "v. 执行",
+          "difficulty": "medium"
+        },
+        {
+          "id": 7,
+          "answer": "queries",
+          "hint": "n. 查询",
+          "difficulty": "medium"
+        },
+        {
+          "id": 8,
+          "answer": "capacity",
+          "hint": "n. 容量；能力",
+          "difficulty": "medium"
+        },
+        {
+          "id": 9,
+          "answer": "unveiled",
+          "hint": "v. 发布；揭晓",
+          "difficulty": "hard"
+        },
+        {
+          "id": 10,
+          "answer": "inference",
+          "hint": "n. 推理",
+          "difficulty": "hard"
+        },
+        {
+          "id": 11,
+          "answer": "boundaries",
+          "hint": "n. 边界",
+          "difficulty": "medium"
+        },
+        {
+          "id": 12,
+          "answer": "collaboration",
+          "hint": "n. 合作",
+          "difficulty": "medium"
+        },
+        {
+          "id": 13,
+          "answer": "deploy",
+          "hint": "v. 部署",
+          "difficulty": "medium"
+        },
+        {
+          "id": 14,
+          "answer": "securely",
+          "hint": "adv. 安全地",
+          "difficulty": "easy"
+        },
+        {
+          "id": 15,
+          "answer": "policymakers",
+          "hint": "n. 政策制定者",
+          "difficulty": "medium"
+        },
+        {
+          "id": 16,
+          "answer": "reflecting",
+          "hint": "v. 反映",
+          "difficulty": "medium"
+        },
+        {
+          "id": 17,
+          "answer": "prominent",
+          "hint": "adj. 突出的；显著的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 18,
+          "answer": "transformation",
+          "hint": "n. 转变；变革",
+          "difficulty": "medium"
+        },
+        {
+          "id": 19,
+          "answer": "regulatory",
+          "hint": "adj. 监管的",
+          "difficulty": "hard"
+        }
+      ],
+      "fullText": "The global artificial intelligence (AI) race is increasingly extending beyond the development of more powerful models, with cloud infrastructure, computing hardware and technology governance emerging as new areas of competition.\nDevelopments at two major technology conferences in the United States this week illustrate the shift.\nAt AWS re:Invent 2026 in Las Vegas, Amazon Web Services CEO Matt Garman said in his Monday keynote that AI agents are becoming the cloud's new \"super users,\" transforming how computing resources are used. Unlike conventional applications that respond to human requests, AI agents can independently execute complex tasks, generate large volumes of queries and interact with multiple systems, creating new demands for computing capacity, speed and security.\nAWS unveiled a series of developments aimed at this shift, including its Trainium3SR AI inference chip, Amazon Ergo open-weight model for software engineering and agentic workflows, and AWS Greenlight, a service designed to keep AI agents within defined operational boundaries. The company also announced an expanded collaboration with OpenAI to help businesses build and deploy AI systems more securely.\nMeanwhile, NVIDIA's GTC conference in Washington, running from November 30 to December 3, is bringing together technology developers, researchers, industry representatives and policymakers. Its agenda covers open models, AI factories, physical AI and high-performance computing, reflecting the growing links between technological development and public policy.\nOn Monday, NVIDIA announced a space-computing platform developed with SpaceX. Its Kyber Galaxy system is designed to bring AI computing into orbit, where it could process satellite data closer to its source and support applications such as climate monitoring and disaster response. The announcement highlights how the boundaries of AI infrastructure are expanding beyond conventional data centers.\nThe policy dimension is also becoming more prominent. On the same day, NVIDIA CEO Jensen Huang faced closed-door questioning by US lawmakers over national security concerns related to advanced AI chips and export controls, according to Reuters.\nTogether, these developments point to a broader transformation in the AI race. The competition is no longer solely about building smarter models, but also about who can provide the computing power, secure deployment systems and regulatory frameworks needed to put AI to work at scale.",
+      "fullTextCn": "全球人工智能（AI）竞赛正日益超越开发更强大模型的范畴，云基础设施、计算硬件和技术治理正成为新的竞争领域。本周在美国举行的两场大型技术会议上的动态说明了这一转变。在拉斯维加斯举行的AWS re:Invent 2026大会上，亚马逊云科技首席执行官马特·加曼在周一的主题演讲中表示，AI智能体正成为云的新“超级用户”，改变着计算资源的使用方式。与响应人类请求的传统应用不同，AI智能体能够独立执行复杂任务、生成大量查询并与多个系统交互，对计算能力、速度和安全性提出了新的需求。AWS发布了一系列针对这一转变的进展，包括其Trainium3SR AI推理芯片、面向软件工程和智能体工作流的Amazon Ergo开放权重模型，以及旨在将AI智能体限制在既定操作边界内的AWS Greenlight服务。\n\n该公司还宣布扩大与OpenAI的合作，帮助企业更安全地构建和部署AI系统。与此同时，英伟达于11月30日至12月3日在华盛顿举行的GTC大会汇聚了技术开发者、研究人员、行业代表和政策制定者。其议程涵盖开放模型、AI工厂、物理AI和高性能计算，反映出技术发展与公共政策之间日益紧密的联系。周一，英伟达宣布与SpaceX合作开发了一个太空计算平台。其Kyber Galaxy系统旨在将AI计算带入轨道，在那里可以更靠近数据源头处理卫星数据，并支持气候监测和灾害响应等应用。\n\n这一公告凸显了AI基础设施的边界正超越传统数据中心而扩展。政策层面的因素也日益突出。据路透社报道，同一天，英伟达首席执行官黄仁勋因涉及先进AI芯片和出口管制的国家安全担忧，接受了美国议员的闭门质询。综合来看，这些动态表明AI竞赛正在发生更广泛的转变。竞争不再仅仅是构建更智能的模型，还在于谁能提供大规模应用AI所需的计算能力、安全部署系统和监管框架。"
+    },
+    {
+      "id": 5,
+      "category": "society",
+      "source": "ECNS",
+      "sourceUrl": "http://www.ecns.cn/cns-wire/2026-12-11/detail-ihfnvnhe3784820.shtml",
+      "title": "China makes historic achievements in human rights: FM spokesperson",
+      "titleCn": "中国在人权领域取得历史性成就：外交部发言人",
+      "summary": "China advocates that people’s happiness is the foremost human right and is committed to the path for human rights development that adapts to the changing times and suits our national conditions, scoring historic achievements on human rights, Chinese Foreign Ministry spokesperson Mao Ning said on Thursday.",
+      "summaryCn": "外交部发言人毛宁表示，中国坚持人民幸福是首要人权，走符合时代和国情的人权发展道路，取得历史性成就，并呼吁国际社会团结合作，避免将人权问题政治化。",
+      "wordCount": 334,
+      "paragraphs": [
+        {
+          "en": "(ECNS) -- China {{0}} that people’s happiness is the {{1}} human right and is committed to the path for human rights development that {{2}} to the changing times and suits our national conditions, {{3}} historic achievements on human rights, Chinese Foreign Ministry spokesperson Mao Ning said on Thursday. Mao made the remarks in response to a question about China's human rights development at a regular press conference. The year 2026 is a {{4}} year for human rights, marking the 60th anniversary of the {{5}} of the International Covenant on Civil and Political Rights and the International Covenant on Economic, Social and Cultural Rights, the 40th anniversary of the adoption of the Declaration on the Right to Development, and the 20th anniversary of the establishment of the Human Rights Council, Mao said. The United Nations set up the Human Rights Day not only to take stock of the advancement of the global cause of human rights, but to build international consensus for more practical actions on protecting human rights, she said. China has released and implemented the Human Rights Action Plan of China for five {{6}} periods, the only major country to do so. It applies systems thinking in planning human rights development, and makes {{7}} effort to protect human rights, so as to deliver on people’s vision for a better life, the spokesperson said. “In this changing and {{8}} world, it is more {{9}} than ever for countries to uphold unity and cooperation, rather than politicize and {{10}} human rights issues, and to uphold dialogue and communication, rather than {{11}} in other countries’ internal affairs under the {{12}} of the so-called human rights issues,” she said. China stands ready to work with all parties to act on the important vision of building a community with a shared future for humanity and the four global initiatives, to better achieve common development, to revise the direction of international human rights governance and to build a just, {{13}} and {{14}} global human rights governance system, Mao added.",
+          "cn": "（中新社）——中国外交部发言人毛宁周四表示，中国主张人民的幸福是首要人权，致力于走适应时代变化、符合国情的人权发展道路，在人权领域取得历史性成就。毛宁在例行记者会上回答有关中国人权发展的问题时作出上述表示。毛宁说，2026年是人权领域的标志性年份，是《公民权利和政治权利国际公约》和《经济、社会及文化权利国际公约》通过60周年、《发展权利宣言》通过40周年以及人权理事会成立20周年。她说，联合国设立人权日不仅是为了盘点全球人权事业的进展，更是为了凝聚国际共识，采取更切实的行动保护人权。这位发言人表示，中国已连续发布并实施五期《国家人权行动计划》，是唯一这样做的大国。中国运用系统思维规划人权发展，不懈努力保护人权，以实现人民对美好生活的向往。她说：“在这个不断变化和动荡的世界中，各国比以往任何时候都更需要坚持团结合作，而不是将人权问题政治化和工具化；更需要坚持对话交流，而不是以所谓人权问题为借口干涉他国内政。”毛宁还表示，中国愿与各方一道，践行构建人类命运共同体和四大全球倡议的重要理念，更好地实现共同发展，调整国际人权治理方向，构建公正、公平、包容的全球人权治理体系。"
+        }
+      ],
+      "blanks": [
+        {
+          "id": 0,
+          "answer": "advocates",
+          "hint": "v. 主张，倡导",
+          "difficulty": "medium"
+        },
+        {
+          "id": 1,
+          "answer": "foremost",
+          "hint": "adj. 首要的，最重要的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 2,
+          "answer": "adapts",
+          "hint": "v. 适应",
+          "difficulty": "easy"
+        },
+        {
+          "id": 3,
+          "answer": "scoring",
+          "hint": "v. 取得，获得",
+          "difficulty": "medium"
+        },
+        {
+          "id": 4,
+          "answer": "landmark",
+          "hint": "adj. 标志性的，里程碑式的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 5,
+          "answer": "adoption",
+          "hint": "n. 通过，采纳",
+          "difficulty": "medium"
+        },
+        {
+          "id": 6,
+          "answer": "consecutive",
+          "hint": "adj. 连续的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 7,
+          "answer": "relentless",
+          "hint": "adj. 不懈的，持续的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 8,
+          "answer": "turbulent",
+          "hint": "adj. 动荡的，混乱的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 9,
+          "answer": "imperative",
+          "hint": "adj. 必要的，紧迫的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 10,
+          "answer": "instrumentalize",
+          "hint": "v. 工具化，利用",
+          "difficulty": "hard"
+        },
+        {
+          "id": 11,
+          "answer": "interfere",
+          "hint": "v. 干涉，干预",
+          "difficulty": "medium"
+        },
+        {
+          "id": 12,
+          "answer": "pretext",
+          "hint": "n. 借口，托辞",
+          "difficulty": "hard"
+        },
+        {
+          "id": 13,
+          "answer": "equitable",
+          "hint": "adj. 公平的，公正的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 14,
+          "answer": "inclusive",
+          "hint": "adj. 包容的",
+          "difficulty": "medium"
+        }
+      ],
+      "fullText": "(ECNS) -- China advocates that people’s happiness is the foremost human right and is committed to the path for human rights development that adapts to the changing times and suits our national conditions, scoring historic achievements on human rights, Chinese Foreign Ministry spokesperson Mao Ning said on Thursday.\nMao made the remarks in response to a question about China's human rights development at a regular press conference.\nThe year 2026 is a landmark year for human rights, marking the 60th anniversary of the adoption of the International Covenant on Civil and Political Rights and the International Covenant on Economic, Social and Cultural Rights, the 40th anniversary of the adoption of the Declaration on the Right to Development, and the 20th anniversary of the establishment of the Human Rights Council, Mao said.\nThe United Nations set up the Human Rights Day not only to take stock of the advancement of the global cause of human rights, but to build international consensus for more practical actions on protecting human rights, she said.\nChina has released and implemented the Human Rights Action Plan of China for five consecutive periods, the only major country to do so. It applies systems thinking in planning human rights development, and makes relentless effort to protect human rights, so as to deliver on people’s vision for a better life, the spokesperson said.\n“In this changing and turbulent world, it is more imperative than ever for countries to uphold unity and cooperation, rather than politicize and instrumentalize human rights issues, and to uphold dialogue and communication, rather than interfere in other countries’ internal affairs under the pretext of the so-called human rights issues,” she said.\nChina stands ready to work with all parties to act on the important vision of building a community with a shared future for humanity and the four global initiatives, to better achieve common development, to revise the direction of international human rights governance and to build a just, equitable and inclusive global human rights governance system, Mao added.",
+      "fullTextCn": "（中新社）——中国外交部发言人毛宁周四表示，中国主张人民的幸福是首要人权，致力于走适应时代变化、符合国情的人权发展道路，在人权领域取得历史性成就。毛宁在例行记者会上回答有关中国人权发展的问题时作出上述表示。毛宁说，2026年是人权领域的标志性年份，是《公民权利和政治权利国际公约》和《经济、社会及文化权利国际公约》通过60周年、《发展权利宣言》通过40周年以及人权理事会成立20周年。她说，联合国设立人权日不仅是为了盘点全球人权事业的进展，更是为了凝聚国际共识，采取更切实的行动保护人权。这位发言人表示，中国已连续发布并实施五期《国家人权行动计划》，是唯一这样做的大国。中国运用系统思维规划人权发展，不懈努力保护人权，以实现人民对美好生活的向往。她说：“在这个不断变化和动荡的世界中，各国比以往任何时候都更需要坚持团结合作，而不是将人权问题政治化和工具化；更需要坚持对话交流，而不是以所谓人权问题为借口干涉他国内政。”毛宁还表示，中国愿与各方一道，践行构建人类命运共同体和四大全球倡议的重要理念，更好地实现共同发展，调整国际人权治理方向，构建公正、公平、包容的全球人权治理体系。"
+    }
+  ]
+}
