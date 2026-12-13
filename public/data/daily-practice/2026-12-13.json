@@ -1,0 +1,641 @@
+{
+  "date": "2026-12-13",
+  "articles": [
+    {
+      "id": 1,
+      "category": "technology",
+      "source": "CGTN",
+      "sourceUrl": "https://news.cgtn.com/news/2026-12-03/As-AI-makes-decisions-for-factories-who-keeps-it-in-check--1SzgfOwElig/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=Tech&Sci",
+      "title": "As AI makes decisions for factories, who keeps it in check?",
+      "titleCn": "当AI为工厂做决策时，谁来监督它？",
+      "summary": "The 2026 \"AI+\" Industrial Ecosystem Conference was held in Beijing from December 1 to 3, with a forum focusing on industrial AI agent interoperability, collaboration and reliability testing. The conference was co-hosted by the Internet Society of China and the World Data Organization.",
+      "summaryCn": "随着工业AI从监控工具转变为生产管理的主动参与者，文章探讨了如何界定AI自主权边界、确保人类审批与可追溯性，以及建立可信运行机制的必要性。",
+      "wordCount": 757,
+      "paragraphs": [
+        {
+          "en": "The intelligent sewing robot \"Aini\" operates on a production line at a zero-carbon smart factory in Ningbo, east China's Zhejiang Province, November 24, 2026. / VCG\nThe 2026 \"AI+\" Industrial Ecosystem Conference was held in Beijing from December 1 to 3, with a forum focusing on industrial AI agent {{0}}, collaboration and reliability testing. The conference was co-hosted by the Internet Society of China and the World Data Organization. At Wanxiang Precision Industry's 5G-connected factory in Xiaoshan District, Hangzhou, east China's Zhejiang Province, an AI-powered visual inspection system is taking on an increasingly important role in quality control on a smart wheel hub bearing production line. Supported by a dedicated 5G network with low {{1}}, industrial cameras transmit images to processing units in real time.",
+          "cn": "2026年11月24日，智能缝纫机器人“爱尼”在中国东部浙江省宁波市一家零碳智能工厂的生产线上运行。/ VCG\n2026年“AI+”产业生态大会于12月1日至3日在北京举行，其中一个论坛聚焦工业AI智能体的互操作性、协作与可靠性测试。本次大会由中国互联网协会和世界数据组织共同主办。在中国东部浙江省杭州市萧山区万向精工的5G互联工厂，一个AI驱动的视觉检测系统在智能轮毂轴承生产线的质量控制中发挥着日益重要的作用。在低延迟专用5G网络的支持下，工业相机将图像实时传输至处理单元。"
+        },
+        {
+          "en": "AI {{2}} can inspect products every 0.5 seconds, identifying minor {{3}} such as scratches and pores. Once a defect is detected, the system automatically diverts {{4}} products. In cases involving batches of abnormal products, it can also trigger a production line {{5}} procedure. This marks a shift in the role of AI from a monitoring tool to an active participant in production management. However, under the company's control procedures, high-risk operations such as shutting down production lines require human review and approval and cannot be left entirely to AI.",
+          "cn": "AI算法每0.5秒即可检测一次产品，识别划痕、气孔等微小缺陷。一旦检测到缺陷，系统会自动分流不合格产品。对于涉及批次异常产品的情况，它还可以触发生产线停机程序。这标志着AI的角色从监控工具转变为生产管理的主动参与者。然而，根据公司的控制程序，关闭生产线等高风险操作需要人工审核和批准，不能完全交由AI处理。"
+        },
+        {
+          "en": "The system also retains operational records throughout the process, from image {{6}} and model-based assessment to subsequent actions. This enables manufacturers to {{7}} the decision-making process, identify affected production batches and track relevant raw materials when quality issues arise. Similar developments are taking place in the textile industry. Tianyi Cloud's AI-powered fabric inspection solution, \"Tianyi Cloud AI Fabric Inspection Platform,\" can identify 14 types of fabric defects, with a {{8}} rate of 100% for long defects. For major defects such as holes and broken yarns, the system can automatically stop production to prevent further losses.",
+          "cn": "该系统还在整个过程中保留操作记录，从图像采集、基于模型的评估到后续操作。这使制造商能够在出现质量问题时追溯决策过程、识别受影响的生产批次并追踪相关原材料。纺织行业也在发生类似的发展。天翼云的AI织物检测解决方案“天翼云AI验布平台”可识别14种织物缺陷，对长缺陷的检出率达100%。对于破洞、断纱等重大缺陷，系统可自动停止生产以防止进一步损失。"
+        },
+        {
+          "en": "Minor or uncertain spot defects, meanwhile, trigger alerts for manual inspection by frontline workers. Following the solution's implementation, the volume of second-grade fabric products at the enterprise declined by more than 80%. The two cases illustrate different approaches to AI-driven decision-making and execution in industrial settings. In some scenarios, AI detects abnormalities and submits proposed actions for approval. In others, it is authorized to automatically stop equipment in response to specific defects, while human {{9}} remains necessary in situations requiring further judgment.",
+          "cn": "与此同时，轻微或不确定的斑点缺陷会触发警报，由一线工人进行人工检查。该解决方案实施后，该企业的二级布产品数量下降了80%以上。这两个案例展示了工业环境中AI驱动决策与执行的两种不同方式。在某些场景中，AI检测异常并提交建议操作以供审批。在另一些场景中，AI被授权针对特定缺陷自动停止设备，而在需要进一步判断的情况下仍需人工干预。"
+        },
+        {
+          "en": "An inspection machine equipped with Tianyi Cloud's AI Fabric Inspection Platform. /China Telecom Corporation Limited\nDefining the boundaries of AI {{10}}\nIn an article published in the ninth issue of New Industrialization in 2026, Zheng Zhiming, an academician of the Chinese Academy of Sciences and a professor at Beihang University, stressed that industrial AI agents should maintain clear functional boundaries among model reasoning, task {{11}} and equipment control. AI agents must not exercise control beyond their authorized scope, Zheng said, adding that high-risk operations should be subject to human approval, exception handling and comprehensive record-keeping to prevent control authority from being {{12}} indiscriminately. Reliability is another critical factor in the large-scale {{13}} of industrial AI. Many industrial AI projects remain at the pilot stage, and broader adoption across production lines will require {{14}} under complex operating conditions, including {{15}} in raw material quality and changes in equipment and lighting conditions.",
+          "cn": "配备天翼云AI验布平台的检测机。/中国电信集团有限公司\n界定AI自主权的边界\n中国科学院院士、北京航空航天大学教授郑志明在2026年第九期《新型工业化》发表的文章中强调，工业AI智能体应在模型推理、任务编排和设备控制之间保持清晰的功能边界。郑志明表示，AI智能体不得行使超出其授权范围的控制权，并补充说，高风险操作应经过人工审批、异常处理和全面记录，以防止控制权被随意下放。可靠性是工业AI大规模部署的另一个关键因素。许多工业AI项目仍处于试点阶段，要在生产线上更广泛地采用，需要在复杂运行条件下进行验证，包括原材料质量波动以及设备和照明条件的变化。"
+        },
+        {
+          "en": "Continuous assessment is also needed to evaluate false alarm rates, missed detection rates and the workload associated with human verification. In addition, industrial AI systems must be tested for the accuracy of cross-system interactions and their ability to halt erroneous operations and restore safe operating conditions in the event of network disruptions or abnormal data. Building trusted operating mechanisms for industrial AI agents\nAccording to the Industrial AI Agent Development Report, released by the China Academy of Industrial Internet in September 2026, industrial AI agents integrate industrial data, knowledge, models and underlying mechanisms. They are capable of environmental perception, task understanding, planning and decision-making, tool invocation, collaborative interaction, controlled execution and feedback-based optimization. Their core function is to translate industrial tasks into executable plans and carry them out through industrial software, business systems and on-site equipment.",
+          "cn": "还需要持续评估误报率、漏检率以及与人工验证相关的工作量。此外，工业AI系统必须测试跨系统交互的准确性，以及在网络中断或数据异常时停止错误操作并恢复安全运行状态的能力。构建工业AI智能体的可信运行机制\n根据中国工业互联网研究院2026年9月发布的《工业AI智能体发展报告》，工业AI智能体整合了工业数据、知识、模型和底层机制。它们具备环境感知、任务理解、规划与决策、工具调用、协同交互、受控执行和基于反馈的优化能力。其核心功能是将工业任务转化为可执行计划，并通过工业软件、业务系统和现场设备加以执行。"
+        },
+        {
+          "en": "This means that an industrial AI agent is not simply an independently operating AI model. Rather, it serves as a task coordination and execution system connecting AI capabilities with industrial software and production equipment. As AI evolves from an auxiliary tool on the production line into an executor of industrial tasks, manufacturers need more than increasingly sophisticated algorithms. They also need operating mechanisms that ensure AI systems are properly authorized, continuously supervised, capable of being stopped and subject to {{16}}.",
+          "cn": "这意味着工业AI智能体并非简单的独立运行的AI模型。相反，它是连接AI能力与工业软件和生产设备的任务协调与执行系统。随着AI从生产线上的辅助工具演变为工业任务的执行者，制造商需要的不仅仅是日益复杂的算法。他们还需要确保AI系统得到适当授权、持续监督、能够被停止并接受问责的运行机制。"
+        }
+      ],
+      "blanks": [
+        {
+          "id": 0,
+          "answer": "interoperability",
+          "hint": "n. 互操作性",
+          "difficulty": "hard"
+        },
+        {
+          "id": 1,
+          "answer": "latency",
+          "hint": "n. 延迟",
+          "difficulty": "medium"
+        },
+        {
+          "id": 2,
+          "answer": "algorithms",
+          "hint": "n. 算法",
+          "difficulty": "medium"
+        },
+        {
+          "id": 3,
+          "answer": "defects",
+          "hint": "n. 缺陷",
+          "difficulty": "easy"
+        },
+        {
+          "id": 4,
+          "answer": "nonconforming",
+          "hint": "adj. 不合格的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 5,
+          "answer": "shutdown",
+          "hint": "n. 停机",
+          "difficulty": "medium"
+        },
+        {
+          "id": 6,
+          "answer": "acquisition",
+          "hint": "n. 采集",
+          "difficulty": "medium"
+        },
+        {
+          "id": 7,
+          "answer": "trace",
+          "hint": "v. 追溯",
+          "difficulty": "medium"
+        },
+        {
+          "id": 8,
+          "answer": "detection",
+          "hint": "n. 检测",
+          "difficulty": "easy"
+        },
+        {
+          "id": 9,
+          "answer": "intervention",
+          "hint": "n. 干预",
+          "difficulty": "medium"
+        },
+        {
+          "id": 10,
+          "answer": "autonomy",
+          "hint": "n. 自主权",
+          "difficulty": "hard"
+        },
+        {
+          "id": 11,
+          "answer": "orchestration",
+          "hint": "n. 编排",
+          "difficulty": "hard"
+        },
+        {
+          "id": 12,
+          "answer": "delegated",
+          "hint": "v. 下放/授权",
+          "difficulty": "hard"
+        },
+        {
+          "id": 13,
+          "answer": "deployment",
+          "hint": "n. 部署",
+          "difficulty": "medium"
+        },
+        {
+          "id": 14,
+          "answer": "verification",
+          "hint": "n. 验证",
+          "difficulty": "medium"
+        },
+        {
+          "id": 15,
+          "answer": "fluctuations",
+          "hint": "n. 波动",
+          "difficulty": "medium"
+        },
+        {
+          "id": 16,
+          "answer": "accountability",
+          "hint": "n. 问责",
+          "difficulty": "hard"
+        }
+      ],
+      "fullText": "The intelligent sewing robot \"Aini\" operates on a production line at a zero-carbon smart factory in Ningbo, east China's Zhejiang Province, November 24, 2026. / VCG\nThe 2026 \"AI+\" Industrial Ecosystem Conference was held in Beijing from December 1 to 3, with a forum focusing on industrial AI agent interoperability, collaboration and reliability testing. The conference was co-hosted by the Internet Society of China and the World Data Organization.\nAt Wanxiang Precision Industry's 5G-connected factory in Xiaoshan District, Hangzhou, east China's Zhejiang Province, an AI-powered visual inspection system is taking on an increasingly important role in quality control on a smart wheel hub bearing production line.\nSupported by a dedicated 5G network with low latency, industrial cameras transmit images to processing units in real time. AI algorithms can inspect products every 0.5 seconds, identifying minor defects such as scratches and pores.\nOnce a defect is detected, the system automatically diverts nonconforming products. In cases involving batches of abnormal products, it can also trigger a production line shutdown procedure.\nThis marks a shift in the role of AI from a monitoring tool to an active participant in production management. However, under the company's control procedures, high-risk operations such as shutting down production lines require human review and approval and cannot be left entirely to AI.\nThe system also retains operational records throughout the process, from image acquisition and model-based assessment to subsequent actions. This enables manufacturers to trace the decision-making process, identify affected production batches and track relevant raw materials when quality issues arise.\nSimilar developments are taking place in the textile industry.\nTianyi Cloud's AI-powered fabric inspection solution, \"Tianyi Cloud AI Fabric Inspection Platform,\" can identify 14 types of fabric defects, with a detection rate of 100% for long defects.\nFor major defects such as holes and broken yarns, the system can automatically stop production to prevent further losses. Minor or uncertain spot defects, meanwhile, trigger alerts for manual inspection by frontline workers. Following the solution's implementation, the volume of second-grade fabric products at the enterprise declined by more than 80%.\nThe two cases illustrate different approaches to AI-driven decision-making and execution in industrial settings. In some scenarios, AI detects abnormalities and submits proposed actions for approval. In others, it is authorized to automatically stop equipment in response to specific defects, while human intervention remains necessary in situations requiring further judgment.\nAn inspection machine equipped with Tianyi Cloud's AI Fabric Inspection Platform. /China Telecom Corporation Limited\nDefining the boundaries of AI autonomy\nIn an article published in the ninth issue of New Industrialization in 2026, Zheng Zhiming, an academician of the Chinese Academy of Sciences and a professor at Beihang University, stressed that industrial AI agents should maintain clear functional boundaries among model reasoning, task orchestration and equipment control.\nAI agents must not exercise control beyond their authorized scope, Zheng said, adding that high-risk operations should be subject to human approval, exception handling and comprehensive record-keeping to prevent control authority from being delegated indiscriminately.\nReliability is another critical factor in the large-scale deployment of industrial AI.\nMany industrial AI projects remain at the pilot stage, and broader adoption across production lines will require verification under complex operating conditions, including fluctuations in raw material quality and changes in equipment and lighting conditions.\nContinuous assessment is also needed to evaluate false alarm rates, missed detection rates and the workload associated with human verification.\nIn addition, industrial AI systems must be tested for the accuracy of cross-system interactions and their ability to halt erroneous operations and restore safe operating conditions in the event of network disruptions or abnormal data.\nBuilding trusted operating mechanisms for industrial AI agents\nAccording to the Industrial AI Agent Development Report, released by the China Academy of Industrial Internet in September 2026, industrial AI agents integrate industrial data, knowledge, models and underlying mechanisms. They are capable of environmental perception, task understanding, planning and decision-making, tool invocation, collaborative interaction, controlled execution and feedback-based optimization.\nTheir core function is to translate industrial tasks into executable plans and carry them out through industrial software, business systems and on-site equipment.\nThis means that an industrial AI agent is not simply an independently operating AI model. Rather, it serves as a task coordination and execution system connecting AI capabilities with industrial software and production equipment.\nAs AI evolves from an auxiliary tool on the production line into an executor of industrial tasks, manufacturers need more than increasingly sophisticated algorithms. They also need operating mechanisms that ensure AI systems are properly authorized, continuously supervised, capable of being stopped and subject to accountability.",
+      "fullTextCn": "2026年11月24日，智能缝纫机器人“爱尼”在中国东部浙江省宁波市一家零碳智能工厂的生产线上运行。/ VCG\n2026年“AI+”产业生态大会于12月1日至3日在北京举行，其中一个论坛聚焦工业AI智能体的互操作性、协作与可靠性测试。本次大会由中国互联网协会和世界数据组织共同主办。在中国东部浙江省杭州市萧山区万向精工的5G互联工厂，一个AI驱动的视觉检测系统在智能轮毂轴承生产线的质量控制中发挥着日益重要的作用。在低延迟专用5G网络的支持下，工业相机将图像实时传输至处理单元。\n\nAI算法每0.5秒即可检测一次产品，识别划痕、气孔等微小缺陷。一旦检测到缺陷，系统会自动分流不合格产品。对于涉及批次异常产品的情况，它还可以触发生产线停机程序。这标志着AI的角色从监控工具转变为生产管理的主动参与者。然而，根据公司的控制程序，关闭生产线等高风险操作需要人工审核和批准，不能完全交由AI处理。\n\n该系统还在整个过程中保留操作记录，从图像采集、基于模型的评估到后续操作。这使制造商能够在出现质量问题时追溯决策过程、识别受影响的生产批次并追踪相关原材料。纺织行业也在发生类似的发展。天翼云的AI织物检测解决方案“天翼云AI验布平台”可识别14种织物缺陷，对长缺陷的检出率达100%。对于破洞、断纱等重大缺陷，系统可自动停止生产以防止进一步损失。\n\n与此同时，轻微或不确定的斑点缺陷会触发警报，由一线工人进行人工检查。该解决方案实施后，该企业的二级布产品数量下降了80%以上。这两个案例展示了工业环境中AI驱动决策与执行的两种不同方式。在某些场景中，AI检测异常并提交建议操作以供审批。在另一些场景中，AI被授权针对特定缺陷自动停止设备，而在需要进一步判断的情况下仍需人工干预。\n\n配备天翼云AI验布平台的检测机。/中国电信集团有限公司\n界定AI自主权的边界\n中国科学院院士、北京航空航天大学教授郑志明在2026年第九期《新型工业化》发表的文章中强调，工业AI智能体应在模型推理、任务编排和设备控制之间保持清晰的功能边界。郑志明表示，AI智能体不得行使超出其授权范围的控制权，并补充说，高风险操作应经过人工审批、异常处理和全面记录，以防止控制权被随意下放。可靠性是工业AI大规模部署的另一个关键因素。许多工业AI项目仍处于试点阶段，要在生产线上更广泛地采用，需要在复杂运行条件下进行验证，包括原材料质量波动以及设备和照明条件的变化。\n\n还需要持续评估误报率、漏检率以及与人工验证相关的工作量。此外，工业AI系统必须测试跨系统交互的准确性，以及在网络中断或数据异常时停止错误操作并恢复安全运行状态的能力。构建工业AI智能体的可信运行机制\n根据中国工业互联网研究院2026年9月发布的《工业AI智能体发展报告》，工业AI智能体整合了工业数据、知识、模型和底层机制。它们具备环境感知、任务理解、规划与决策、工具调用、协同交互、受控执行和基于反馈的优化能力。其核心功能是将工业任务转化为可执行计划，并通过工业软件、业务系统和现场设备加以执行。\n\n这意味着工业AI智能体并非简单的独立运行的AI模型。相反，它是连接AI能力与工业软件和生产设备的任务协调与执行系统。随着AI从生产线上的辅助工具演变为工业任务的执行者，制造商需要的不仅仅是日益复杂的算法。他们还需要确保AI系统得到适当授权、持续监督、能够被停止并接受问责的运行机制。"
+    },
+    {
+      "id": 2,
+      "category": "society",
+      "source": "CGTN",
+      "sourceUrl": "https://news.cgtn.com/news/2026-12-11/Six-Chinese-dining-etiquette-tips-to-know-as-UNESCO-hails-the-cuisine-1SMjS8TGniE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+      "title": "Six Chinese dining etiquette tips to know as UNESCO hails the cuisine",
+      "titleCn": "联合国教科文组织赞誉中国美食：六大中国餐桌礼仪须知",
+      "summary": "Six Chinese dining etiquette tips to know as UNESCO hails the cuisine",
+      "summaryCn": "中国美食入选联合国教科文组织人类非物质文化遗产代表作名录，本文介绍了六项中国餐桌礼仪，包括让主人点菜、转动转盘、使用筷子、先为他人夹菜、敬酒时尊重长辈以及最后上米饭等习俗。",
+      "wordCount": 835,
+      "paragraphs": [
+        {
+          "en": "On December 1, Chinese cuisine was added to UNESCO's Representative List of the Intangible Cultural Heritage of Humanity during a committee session in Xiamen, east China’s Fujian Province. What won the committee over wasn't any single dish, but the food culture as a whole. In a media interview, Chen Ji of the China Intangible Cultural Heritage Safeguarding Association described it as \"an entire system spanning how the Chinese people select, process and pair ingredients, cook, and share and {{2}} food.\"\nIn another interview, Zhang Peng, an associate professor at Nanjing Normal University, said the {{1}} reflects values, such as following seasonal {{3}}, balancing flavors, avoiding waste and family togetherness. This recognition also provides Chinese cuisine greater international recognition and offers a window into the lifestyles and cultural values of the Chinese people. Bai Wei of the World Federation of Chinese Catering Industry called food \"a shared language,\" connecting people with its {{4}} for nature, care for family and longing for those far away.",
+          "cn": "12月1日，在中国东部福建省厦门市举行的一次委员会会议上，中国美食被列入联合国教科文组织人类非物质文化遗产代表作名录。打动委员会的并非任何一道单独的菜肴，而是整个饮食文化。在接受媒体采访时，中国非物质文化遗产保护协会的陈吉将其描述为“一个完整的体系，涵盖中国人如何选择、加工和搭配食材，烹饪，以及分享和品味食物”。在另一次采访中，南京师范大学副教授张鹏表示，这项遗产反映了价值观，例如遵循季节节律、平衡口味、避免浪费和家庭团聚。这一认可也为中国美食提供了更大的国际知名度，并为了解中国人的生活方式和文化价值观打开了一扇窗口。世界中餐业联合会的白薇称美食是“一种共同的语言”，以其对自然的敬畏、对家庭的关爱和对远方亲人的思念将人们连接在一起。"
+        },
+        {
+          "en": "Chinese dining {{5}} is built on thousands of years of tradition, rooted in Confucian values of respect, harmony and community. Enjoying Chinese cuisine goes beyond just good food, it's an experience. For the most part, Chinese meals are enjoyed in groups, and with that comes a set of unwritten rules that have become part of dining table etiquette. Here's a breakdown of six dos and don'ts when dining Chinese style. 1.",
+          "cn": "中国餐桌礼仪建立在数千年传统之上，植根于儒家尊重、和谐与群体的价值观。享受中国美食不仅仅是好吃的食物，更是一种体验。大多数情况下，中国餐是群体享用的，随之而来的是一套已成为餐桌礼仪一部分的不成文规则。以下是中式用餐的六项宜与忌。1."
+        },
+        {
+          "en": "Let the host order because the {{6}} is the point\nChinese dining includes a lot of shared meals, where the host usually orders a variety of dishes. At many Chinese meals the person doing the inviting does the ordering. To Western eyes, the spread can look wonderfully {{7}}, with meats, seafood and vegetables chosen so that everyone finds something they love. Hosts often order more than the table can finish, since a {{8}} spread can suggest there was too little to go around. When guests are over, that usually means more meat than greens, which is a warm signal of {{9}} rather than a nutritional oversight.",
+          "cn": "让主人点菜，因为慷慨才是重点。中国餐饮包括许多共享餐食，主人通常会点各种菜肴。在许多中国餐宴上，发出邀请的人负责点菜。在西方人看来，满桌的菜肴可能显得非常奢侈，肉类、海鲜和蔬菜的选择让每个人都能找到自己喜欢的。主人通常会点得比桌上能吃完的更多，因为稀疏的菜桌可能暗示食物不够分配。客人来访时，这通常意味着肉比蔬菜多，这是热情好客的温暖信号，而非营养上的疏忽。"
+        },
+        {
+          "en": "Dishes also tend to be ordered in even numbers for luck, and eight is especially {{10}} because in Chinese, bā (eight) sounds very similar to fā, which means wealth or {{11}}. 2. Turn the lazy Susan slowly, toward the guest of honor\nIn many Chinese meals, food is served on rotating tray or lazy Susan which provides the table with access to various dishes. The rotating tray exists so that everyone can reach everything, which means the etiquette around it is mostly about patience. Turn it {{12}}, pause whenever someone is serving themselves, and when a fresh dish arrives, send it toward the oldest person or the guest of honor so they get the first bite.",
+          "cn": "菜肴也倾向于点偶数以求吉利，八尤其吉祥，因为在中文里，bā（八）的发音与fā非常相似，意为财富或繁荣。2. 慢慢转动转盘，朝向贵宾。在许多中国餐宴上，食物放在旋转托盘或转盘上，让桌上的人都能取到各种菜肴。旋转托盘的存在是为了让每个人都能拿到所有东西，这意味着围绕它的礼仪主要是关于耐心。顺时针转动，每当有人夹菜时就暂停，当新菜上来时，把它转向最年长的人或贵宾，让他们先尝。"
+        },
+        {
+          "en": "Resist the urge to spin it straight back to hunt down your favorite ingredient. 3. Mastering chopsticks\nUsing chopsticks is common practice in China, and they come with their own set of rules. Never stand chopsticks upright in a bowl of rice, because the shape looks like {{13}} burned for the dead. Avoid tapping them on a bowl or passing food from one pair to another.",
+          "cn": "克制住直接转回来寻找你最喜欢的食材的冲动。3. 掌握筷子。在中国，使用筷子是常见做法，它们有自己的规则。永远不要把筷子直立插在米饭碗里，因为形状看起来像为死者燃烧的香。避免用筷子敲碗或将食物从一双筷子传到另一双。"
+        },
+        {
+          "en": "Don't point them at people either. One insider described chopsticks as an extension of your fingers: just as in the West, pointing at someone is considered rude. During pauses, rest them across your bowl or on the holder, but never cross chopsticks. 4. Dish up for your neighbor before yourself\nEnsuring those around you have been served first is a sign of good manners in Chinese culture.",
+          "cn": "也不要将筷子指向他人。一位内部人士将筷子描述为手指的延伸：就像在西方一样，指向某人被认为是粗鲁的。暂停时，将筷子横放在碗上或筷架上，但切勿交叉筷子。4. 先为邻座夹菜，再为自己。确保周围的人先被服务到，在中国文化中是礼貌的表现。"
+        },
+        {
+          "en": "Before you reach for rice, a drink or a napkin, check whether the people beside you need the same thing, a habit often described as a sign of good manners at a Chinese table. Use the serving chopsticks or spoon when they are provided, take a {{14}} portion so there is variety left for others, and if your host places food on your plate, accept a little or politely say you are full. 5. Respect your elders when {{15}}\nAs in Western culture, sharing a toast at the table is a popular practice in Chinese culture. Ganbei!",
+          "cn": "在你伸手拿米饭、饮料或餐巾之前，检查旁边的人是否需要同样的东西，这一习惯在中国餐桌上常被描述为礼貌的表现。当提供公筷或公勺时使用它们，取适量的份量以便为他人留下多样性，如果主人把食物放在你盘子里，接受一点或礼貌地说你饱了。5. 敬酒时尊重长辈。与西方文化一样，在餐桌上共同敬酒在中国文化中是一种流行做法。干杯！"
+        },
+        {
+          "en": "The Chinese version of \"cheers\" in the Western world. Ganbei means \"dry cup,\" which is essentially like saying \"bottoms up.\" But there are a few rules to this toast. Always keep your glass lower than the other person’s when {{16}}, as this shows respect. If you can't drink alcohol, say so before the toast and have juice, tea or water instead. As the guest, it’s polite to propose a toast back to the host.",
+          "cn": "这是西方世界“干杯”的中文版本。干杯意思是“干杯”，本质上就像说“ bottoms up”。但这个敬酒有几条规则。碰杯时始终让你的杯子低于对方的杯子，因为这表示尊重。如果你不能喝酒，在敬酒前说明，改喝果汁、茶或水。作为客人，回敬主人是礼貌的。"
+        },
+        {
+          "en": "6. Save the rice for last\nStaple food like rice is often served last at a dining table. UNESCO's description of the cuisine mentions balancing {{17}} foods and dishes and following specific dish-serving {{18}}. This suggests a set order to the meal, and in many homes rice is a staple that arrives after the main dishes. A common explanation is that rice is filling, so holding it back keeps the spotlight on the other dishes.",
+          "cn": "6. 把米饭留到最后。像米饭这样的主食通常在餐桌上最后供应。联合国教科文组织对烹饪的描述提到平衡主食和菜肴，并遵循特定的上菜顺序。这表明用餐有固定的顺序，在许多家庭中，米饭是主菜之后才上的主食。一个常见的解释是米饭容易饱腹，所以留到最后可以让大家继续关注其他菜肴。"
+        }
+      ],
+      "blanks": [
+        {
+          "id": 0,
+          "answer": "heritage",
+          "hint": "n. 遗产",
+          "difficulty": "medium"
+        },
+        {
+          "id": 1,
+          "answer": "savor",
+          "hint": "v. 品味，享受",
+          "difficulty": "hard"
+        },
+        {
+          "id": 2,
+          "answer": "rhythms",
+          "hint": "n. 节奏，节律",
+          "difficulty": "medium"
+        },
+        {
+          "id": 3,
+          "answer": "reverence",
+          "hint": "n. 敬畏，尊敬",
+          "difficulty": "hard"
+        },
+        {
+          "id": 4,
+          "answer": "etiquette",
+          "hint": "n. 礼仪，礼节",
+          "difficulty": "medium"
+        },
+        {
+          "id": 5,
+          "answer": "generosity",
+          "hint": "n. 慷慨，大方",
+          "difficulty": "medium"
+        },
+        {
+          "id": 6,
+          "answer": "extravagant",
+          "hint": "adj. 奢侈的，铺张的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 7,
+          "answer": "sparse",
+          "hint": "adj. 稀疏的，稀少的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 8,
+          "answer": "hospitality",
+          "hint": "n. 好客，殷勤",
+          "difficulty": "medium"
+        },
+        {
+          "id": 9,
+          "answer": "auspicious",
+          "hint": "adj. 吉利的，吉祥的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 10,
+          "answer": "prosperity",
+          "hint": "n. 繁荣，兴旺",
+          "difficulty": "medium"
+        },
+        {
+          "id": 11,
+          "answer": "clockwise",
+          "hint": "adv. 顺时针方向地",
+          "difficulty": "medium"
+        },
+        {
+          "id": 12,
+          "answer": "incense",
+          "hint": "n. 香（供燃烧用）",
+          "difficulty": "medium"
+        },
+        {
+          "id": 13,
+          "answer": "modest",
+          "hint": "adj. 适度的，谦虚的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 14,
+          "answer": "toasting",
+          "hint": "n. 敬酒，干杯",
+          "difficulty": "easy"
+        },
+        {
+          "id": 15,
+          "answer": "clinking",
+          "hint": "v. 碰杯（clink的现在分词）",
+          "difficulty": "medium"
+        },
+        {
+          "id": 16,
+          "answer": "staple",
+          "hint": "n. 主食；adj. 主要的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 17,
+          "answer": "sequences",
+          "hint": "n. 顺序，序列",
+          "difficulty": "medium"
+        }
+      ],
+      "fullText": "On December 1, Chinese cuisine was added to UNESCO's Representative List of the Intangible Cultural Heritage of Humanity during a committee session in Xiamen, east China’s Fujian Province. What won the committee over wasn't any single dish, but the food culture as a whole. In a media interview, Chen Ji of the China Intangible Cultural Heritage Safeguarding Association described it as \"an entire system spanning how the Chinese people select, process and pair ingredients, cook, and share and savor food.\"\nIn another interview, Zhang Peng, an associate professor at Nanjing Normal University, said the heritage reflects values, such as following seasonal rhythms, balancing flavors, avoiding waste and family togetherness. This recognition also provides Chinese cuisine greater international recognition and offers a window into the lifestyles and cultural values of the Chinese people. Bai Wei of the World Federation of Chinese Catering Industry called food \"a shared language,\" connecting people with its reverence for nature, care for family and longing for those far away.\nChinese dining etiquette is built on thousands of years of tradition, rooted in Confucian values of respect, harmony and community.\nEnjoying Chinese cuisine goes beyond just good food, it's an experience. For the most part, Chinese meals are enjoyed in groups, and with that comes a set of unwritten rules that have become part of dining table etiquette. Here's a breakdown of six dos and don'ts when dining Chinese style.\n1. Let the host order because the generosity is the point\nChinese dining includes a lot of shared meals, where the host usually orders a variety of dishes. \nAt many Chinese meals the person doing the inviting does the ordering. To Western eyes, the spread can look wonderfully extravagant, with meats, seafood and vegetables chosen so that everyone finds something they love. Hosts often order more than the table can finish, since a sparse spread can suggest there was too little to go around. When guests are over, that usually means more meat than greens, which is a warm signal of hospitality rather than a nutritional oversight. Dishes also tend to be ordered in even numbers for luck, and eight is especially auspicious because in Chinese, bā (eight) sounds very similar to fā, which means wealth or prosperity.\n2. Turn the lazy Susan slowly, toward the guest of honor\nIn many Chinese meals, food is served on rotating tray or lazy Susan which provides the table with access to various dishes. \nThe rotating tray exists so that everyone can reach everything, which means the etiquette around it is mostly about patience. Turn it clockwise, pause whenever someone is serving themselves, and when a fresh dish arrives, send it toward the oldest person or the guest of honor so they get the first bite. Resist the urge to spin it straight back to hunt down your favorite ingredient.\n3. Mastering chopsticks\nUsing chopsticks is common practice in China, and they come with their own set of rules. \nNever stand chopsticks upright in a bowl of rice, because the shape looks like incense burned for the dead. Avoid tapping them on a bowl or passing food from one pair to another. Don't point them at people either. One insider described chopsticks as an extension of your fingers: just as in the West, pointing at someone is considered rude. During pauses, rest them across your bowl or on the holder, but never cross chopsticks.\n4. Dish up for your neighbor before yourself\nEnsuring those around you have been served first is a sign of good manners in Chinese culture. \nBefore you reach for rice, a drink or a napkin, check whether the people beside you need the same thing, a habit often described as a sign of good manners at a Chinese table. Use the serving chopsticks or spoon when they are provided, take a modest portion so there is variety left for others, and if your host places food on your plate, accept a little or politely say you are full.\n5. Respect your elders when toasting\nAs in Western culture, sharing a toast at the table is a popular practice in Chinese culture. \nGanbei! The Chinese version of \"cheers\" in the Western world. Ganbei means \"dry cup,\" which is essentially like saying \"bottoms up.\" But there are a few rules to this toast. Always keep your glass lower than the other person’s when clinking, as this shows respect. If you can't drink alcohol, say so before the toast and have juice, tea or water instead. As the guest, it’s polite to propose a toast back to the host.\n6. Save the rice for last\nStaple food like rice is often served last at a dining table. \nUNESCO's description of the cuisine mentions balancing staple foods and dishes and following specific dish-serving sequences. This suggests a set order to the meal, and in many homes rice is a staple that arrives after the main dishes. A common explanation is that rice is filling, so holding it back keeps the spotlight on the other dishes.",
+      "fullTextCn": "12月1日，在中国东部福建省厦门市举行的一次委员会会议上，中国美食被列入联合国教科文组织人类非物质文化遗产代表作名录。打动委员会的并非任何一道单独的菜肴，而是整个饮食文化。在接受媒体采访时，中国非物质文化遗产保护协会的陈吉将其描述为“一个完整的体系，涵盖中国人如何选择、加工和搭配食材，烹饪，以及分享和品味食物”。在另一次采访中，南京师范大学副教授张鹏表示，这项遗产反映了价值观，例如遵循季节节律、平衡口味、避免浪费和家庭团聚。这一认可也为中国美食提供了更大的国际知名度，并为了解中国人的生活方式和文化价值观打开了一扇窗口。世界中餐业联合会的白薇称美食是“一种共同的语言”，以其对自然的敬畏、对家庭的关爱和对远方亲人的思念将人们连接在一起。\n\n中国餐桌礼仪建立在数千年传统之上，植根于儒家尊重、和谐与群体的价值观。享受中国美食不仅仅是好吃的食物，更是一种体验。大多数情况下，中国餐是群体享用的，随之而来的是一套已成为餐桌礼仪一部分的不成文规则。以下是中式用餐的六项宜与忌。1.\n\n让主人点菜，因为慷慨才是重点。中国餐饮包括许多共享餐食，主人通常会点各种菜肴。在许多中国餐宴上，发出邀请的人负责点菜。在西方人看来，满桌的菜肴可能显得非常奢侈，肉类、海鲜和蔬菜的选择让每个人都能找到自己喜欢的。主人通常会点得比桌上能吃完的更多，因为稀疏的菜桌可能暗示食物不够分配。客人来访时，这通常意味着肉比蔬菜多，这是热情好客的温暖信号，而非营养上的疏忽。\n\n菜肴也倾向于点偶数以求吉利，八尤其吉祥，因为在中文里，bā（八）的发音与fā非常相似，意为财富或繁荣。2. 慢慢转动转盘，朝向贵宾。在许多中国餐宴上，食物放在旋转托盘或转盘上，让桌上的人都能取到各种菜肴。旋转托盘的存在是为了让每个人都能拿到所有东西，这意味着围绕它的礼仪主要是关于耐心。顺时针转动，每当有人夹菜时就暂停，当新菜上来时，把它转向最年长的人或贵宾，让他们先尝。\n\n克制住直接转回来寻找你最喜欢的食材的冲动。3. 掌握筷子。在中国，使用筷子是常见做法，它们有自己的规则。永远不要把筷子直立插在米饭碗里，因为形状看起来像为死者燃烧的香。避免用筷子敲碗或将食物从一双筷子传到另一双。\n\n也不要将筷子指向他人。一位内部人士将筷子描述为手指的延伸：就像在西方一样，指向某人被认为是粗鲁的。暂停时，将筷子横放在碗上或筷架上，但切勿交叉筷子。4. 先为邻座夹菜，再为自己。确保周围的人先被服务到，在中国文化中是礼貌的表现。\n\n在你伸手拿米饭、饮料或餐巾之前，检查旁边的人是否需要同样的东西，这一习惯在中国餐桌上常被描述为礼貌的表现。当提供公筷或公勺时使用它们，取适量的份量以便为他人留下多样性，如果主人把食物放在你盘子里，接受一点或礼貌地说你饱了。5. 敬酒时尊重长辈。与西方文化一样，在餐桌上共同敬酒在中国文化中是一种流行做法。干杯！\n\n这是西方世界“干杯”的中文版本。干杯意思是“干杯”，本质上就像说“ bottoms up”。但这个敬酒有几条规则。碰杯时始终让你的杯子低于对方的杯子，因为这表示尊重。如果你不能喝酒，在敬酒前说明，改喝果汁、茶或水。作为客人，回敬主人是礼貌的。\n\n6. 把米饭留到最后。像米饭这样的主食通常在餐桌上最后供应。联合国教科文组织对烹饪的描述提到平衡主食和菜肴，并遵循特定的上菜顺序。这表明用餐有固定的顺序，在许多家庭中，米饭是主菜之后才上的主食。一个常见的解释是米饭容易饱腹，所以留到最后可以让大家继续关注其他菜肴。"
+    },
+    {
+      "id": 3,
+      "category": "military",
+      "source": "CGTN",
+      "sourceUrl": "https://news.cgtn.com/news/2026-12-11/Chinese-French-foreign-ministers-hold-talks-in-Beijing-1SMiYz4aR6E/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+      "title": "Chinese, French foreign ministers hold talks in Beijing",
+      "titleCn": "中法外长在北京举行会谈",
+      "summary": "China stands ready to share its market and development opportunities with Europe, properly resolve specific economic and trade differences through dialogue and consultation, and promote the sound and steady development of China-Europe relations, Chinese Foreign Minister Wang Yi said on Thursday.",
+      "summaryCn": "中国外长王毅与法国外长巴罗在北京会谈，双方就深化中法战略伙伴关系、经贸合作及中欧关系等议题交换意见。",
+      "wordCount": 427,
+      "paragraphs": [
+        {
+          "en": "Chinese Foreign Minister Wang Yi (R), also a member of the Political Bureau of the Communist Party of China Central Committee, holds talks with French Minister for Europe and Foreign Affairs Jean-Noel Barrot in Beijing, China, December 10, 2026. /Xinhua\nChina stands ready to share its market and development opportunities with Europe, {{0}} {{1}} specific economic and trade differences through dialogue and {{2}}, and promote the sound and {{3}} development of China-Europe relations, Chinese Foreign Minister Wang Yi said on Thursday. Wang, also a member of the Political Bureau of the Communist Party of China Central Committee, made the remarks when holding talks with French Minister for Europe and Foreign Affairs Jean-Noel Barrot in Beijing. Noting that the world is currently witnessing growing {{4}} and global governance faces {{5}} challenges, Wang said the international community expects major countries to strengthen {{6}}. He called on China and France to stay on the general path of the China-France {{7}} {{8}} partnership, {{9}} political trust, promote open {{27}}, {{10}} {{11}}, and jointly address global challenges. Wang said that China's policy toward France remains {{12}} and stable, and maintaining sound relations with China serves France's {{13}} and long-term interests.",
+          "cn": "2026年12月10日，中国外交部长、中共中央政治局委员王毅（右）在北京与法国欧洲和外交部长让-诺埃尔·巴罗举行会谈。/新华社\n中国外交部长王毅周四表示，中国愿与欧洲分享市场和发展机遇，通过对话协商妥善解决具体经贸分歧，推动中欧关系健康稳定发展。王毅（中共中央政治局委员）在北京与法国欧洲和外交部长让-诺埃尔·巴罗会谈时作出上述表示。王毅指出，当前世界动荡加剧，全球治理面临严峻挑战，国际社会期待大国加强协调。他呼吁中法坚持中法全面战略伙伴关系的大方向，深化政治互信，推进开放合作，坚持多边主义，共同应对全球性挑战。王毅表示，中国对法政策保持连续性和稳定性，维护良好的中法关系符合法国的根本利益和长远利益。"
+        },
+        {
+          "en": "China stands ready to continue working with France to keep close dialogue at all levels, advance {{14}} cooperation in {{15}}, trade and investment, finance and other fields, and further strengthen people-to-people and cultural {{23}}, he added. China is firmly pursuing high-level opening up, Wang stressed, adding that it stands ready to import more high-quality French products, support capable Chinese {{16}} willing to invest and operate in France, and welcomes French enterprises to continue taking an active part in platforms such as the China International Import Expo and the China International Fair for Trade in Services. China hopes that France will provide a fair, stable and {{17}} business environment for Chinese enterprises, said Wang. Barrot said that as {{18}} members of the UN Security Council, France and China share common responsibilities and a common {{19}} to promoting global peace and security, adding that maintaining high-level strategic communication and strengthening cooperation in various fields are vital to global {{20}} and {{21}}. He said France firmly {{22}} to the one-China policy. Barrot called on the two countries to maintain high-level exchanges, deepen practical cooperation in the economy, trade and investment and other fields, promote people-to-people and cultural exchanges, and jointly uphold multilateralism and advance common development.",
+          "cn": "他补充说，中国愿继续与法国一道，保持各级别密切对话，推进航空航天、贸易投资、金融等领域务实合作，进一步加强人文交流。王毅强调，中国坚定推进高水平对外开放，愿进口更多法国优质产品，支持有实力的中国企业赴法投资兴业，欢迎法国企业继续积极参与中国国际进口博览会、中国国际服务贸易交易会等平台。王毅表示，希望法方为中国企业提供公平、稳定、可预期的营商环境。巴罗表示，作为联合国安理会常任理事国，法中两国肩负共同责任，共同致力于促进全球和平与安全，保持高层战略沟通、加强各领域合作对全球繁荣稳定至关重要。他表示，法国坚定奉行一个中国政策。巴罗呼吁两国保持高层交往，深化经贸投资等领域务实合作，促进人文交流，共同维护多边主义，推进共同发展。"
+        },
+        {
+          "en": "Speaking on China-Europe relations, Barrot said that the European side does not want a trade war and {{24}} properly resolving differences through dialogue and consultation to {{25}} {{26}} cooperation.",
+          "cn": "在谈及中欧关系时，巴罗表示，欧方不想要贸易战，主张通过对话协商妥善解决分歧，实现合作共赢。"
+        }
+      ],
+      "blanks": [
+        {
+          "id": 0,
+          "answer": "properly",
+          "hint": "adv. 妥善地",
+          "difficulty": "medium"
+        },
+        {
+          "id": 1,
+          "answer": "resolve",
+          "hint": "v. 解决",
+          "difficulty": "medium"
+        },
+        {
+          "id": 2,
+          "answer": "consultation",
+          "hint": "n. 协商",
+          "difficulty": "hard"
+        },
+        {
+          "id": 3,
+          "answer": "steady",
+          "hint": "adj. 稳定的",
+          "difficulty": "easy"
+        },
+        {
+          "id": 4,
+          "answer": "turbulence",
+          "hint": "n. 动荡",
+          "difficulty": "hard"
+        },
+        {
+          "id": 5,
+          "answer": "severe",
+          "hint": "adj. 严峻的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 6,
+          "answer": "coordination",
+          "hint": "n. 协调",
+          "difficulty": "hard"
+        },
+        {
+          "id": 7,
+          "answer": "comprehensive",
+          "hint": "adj. 全面的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 8,
+          "answer": "strategic",
+          "hint": "adj. 战略的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 9,
+          "answer": "deepen",
+          "hint": "v. 深化",
+          "difficulty": "easy"
+        },
+        {
+          "id": 10,
+          "answer": "uphold",
+          "hint": "v. 坚持/维护",
+          "difficulty": "hard"
+        },
+        {
+          "id": 11,
+          "answer": "multilateralism",
+          "hint": "n. 多边主义",
+          "difficulty": "hard"
+        },
+        {
+          "id": 12,
+          "answer": "consistent",
+          "hint": "adj. 一致的/连续的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 13,
+          "answer": "fundamental",
+          "hint": "adj. 根本的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 14,
+          "answer": "practical",
+          "hint": "adj. 务实的",
+          "difficulty": "easy"
+        },
+        {
+          "id": 15,
+          "answer": "aerospace",
+          "hint": "n. 航空航天",
+          "difficulty": "hard"
+        },
+        {
+          "id": 16,
+          "answer": "enterprises",
+          "hint": "n. 企业",
+          "difficulty": "medium"
+        },
+        {
+          "id": 17,
+          "answer": "predictable",
+          "hint": "adj. 可预测的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 18,
+          "answer": "permanent",
+          "hint": "adj. 常任的/永久的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 19,
+          "answer": "commitment",
+          "hint": "n. 承诺/致力",
+          "difficulty": "medium"
+        },
+        {
+          "id": 20,
+          "answer": "prosperity",
+          "hint": "n. 繁荣",
+          "difficulty": "hard"
+        },
+        {
+          "id": 21,
+          "answer": "stability",
+          "hint": "n. 稳定",
+          "difficulty": "medium"
+        },
+        {
+          "id": 22,
+          "answer": "adheres",
+          "hint": "v. 坚持/遵守",
+          "difficulty": "hard"
+        },
+        {
+          "id": 23,
+          "answer": "exchanges",
+          "hint": "n. 交流",
+          "difficulty": "easy"
+        },
+        {
+          "id": 24,
+          "answer": "advocates",
+          "hint": "v. 主张/倡导",
+          "difficulty": "hard"
+        },
+        {
+          "id": 25,
+          "answer": "achieve",
+          "hint": "v. 实现",
+          "difficulty": "easy"
+        },
+        {
+          "id": 26,
+          "answer": "win-win",
+          "hint": "adj. 双赢的",
+          "difficulty": "easy"
+        },
+        {
+          "id": 27,
+          "answer": "cooperation",
+          "hint": "n. 合作",
+          "difficulty": "easy"
+        }
+      ],
+      "fullText": "Chinese Foreign Minister Wang Yi (R), also a member of the Political Bureau of the Communist Party of China Central Committee, holds talks with French Minister for Europe and Foreign Affairs Jean-Noel Barrot in Beijing, China, December 10, 2026. /Xinhua\nChina stands ready to share its market and development opportunities with Europe, properly resolve specific economic and trade differences through dialogue and consultation, and promote the sound and steady development of China-Europe relations, Chinese Foreign Minister Wang Yi said on Thursday.\nWang, also a member of the Political Bureau of the Communist Party of China Central Committee, made the remarks when holding talks with French Minister for Europe and Foreign Affairs Jean-Noel Barrot in Beijing.\nNoting that the world is currently witnessing growing turbulence and global governance faces severe challenges, Wang said the international community expects major countries to strengthen coordination.\nHe called on China and France to stay on the general path of the China-France comprehensive strategic partnership, deepen political trust, promote open cooperation, uphold multilateralism, and jointly address global challenges.\nWang said that China's policy toward France remains consistent and stable, and maintaining sound relations with China serves France's fundamental and long-term interests. China stands ready to continue working with France to keep close dialogue at all levels, advance practical cooperation in aerospace, trade and investment, finance and other fields, and further strengthen people-to-people and cultural exchanges, he added.\nChina is firmly pursuing high-level opening up, Wang stressed, adding that it stands ready to import more high-quality French products, support capable Chinese enterprises willing to invest and operate in France, and welcomes French enterprises to continue taking an active part in platforms such as the China International Import Expo and the China International Fair for Trade in Services.\nChina hopes that France will provide a fair, stable and predictable business environment for Chinese enterprises, said Wang.\nBarrot said that as permanent members of the UN Security Council, France and China share common responsibilities and a common commitment to promoting global peace and security, adding that maintaining high-level strategic communication and strengthening cooperation in various fields are vital to global prosperity and stability.\nHe said France firmly adheres to the one-China policy.\nBarrot called on the two countries to maintain high-level exchanges, deepen practical cooperation in the economy, trade and investment and other fields, promote people-to-people and cultural exchanges, and jointly uphold multilateralism and advance common development.\nSpeaking on China-Europe relations, Barrot said that the European side does not want a trade war and advocates properly resolving differences through dialogue and consultation to achieve win-win cooperation.",
+      "fullTextCn": "2026年12月10日，中国外交部长、中共中央政治局委员王毅（右）在北京与法国欧洲和外交部长让-诺埃尔·巴罗举行会谈。/新华社\n中国外交部长王毅周四表示，中国愿与欧洲分享市场和发展机遇，通过对话协商妥善解决具体经贸分歧，推动中欧关系健康稳定发展。王毅（中共中央政治局委员）在北京与法国欧洲和外交部长让-诺埃尔·巴罗会谈时作出上述表示。王毅指出，当前世界动荡加剧，全球治理面临严峻挑战，国际社会期待大国加强协调。他呼吁中法坚持中法全面战略伙伴关系的大方向，深化政治互信，推进开放合作，坚持多边主义，共同应对全球性挑战。王毅表示，中国对法政策保持连续性和稳定性，维护良好的中法关系符合法国的根本利益和长远利益。\n\n他补充说，中国愿继续与法国一道，保持各级别密切对话，推进航空航天、贸易投资、金融等领域务实合作，进一步加强人文交流。王毅强调，中国坚定推进高水平对外开放，愿进口更多法国优质产品，支持有实力的中国企业赴法投资兴业，欢迎法国企业继续积极参与中国国际进口博览会、中国国际服务贸易交易会等平台。王毅表示，希望法方为中国企业提供公平、稳定、可预期的营商环境。巴罗表示，作为联合国安理会常任理事国，法中两国肩负共同责任，共同致力于促进全球和平与安全，保持高层战略沟通、加强各领域合作对全球繁荣稳定至关重要。他表示，法国坚定奉行一个中国政策。巴罗呼吁两国保持高层交往，深化经贸投资等领域务实合作，促进人文交流，共同维护多边主义，推进共同发展。\n\n在谈及中欧关系时，巴罗表示，欧方不想要贸易战，主张通过对话协商妥善解决分歧，实现合作共赢。"
+    },
+    {
+      "id": 4,
+      "category": "technology",
+      "source": "CGTN",
+      "sourceUrl": "https://news.cgtn.com/news/2026-12-10/AI-attacks-hit-unemployment-systems-in-17-US-states-1SKWjPneVbi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=Tech&Sci",
+      "title": "AI attacks hit unemployment systems in 17 US states",
+      "titleCn": "AI攻击袭击美国17州失业系统",
+      "summary": "AI attacks hit unemployment systems in 17 US states",
+      "summaryCn": "人工智能攻击导致美国至少17个州的失业系统受影响，其中七个州被迫下线门户网站，官员担忧攻击可能进一步蔓延。",
+      "wordCount": 390,
+      "paragraphs": [
+        {
+          "en": "Artificial intelligence (AI) attacks hit at least 17 states' unemployment systems over the last six days, causing at least seven to take their portals offline, a government official said on Wednesday. An official in an affected state, who was not {{0}} to speak publicly, said the US Department of Labor was told about the attacks at a meeting with states on Wednesday. The attacks began on December 4. A sign makes the location of the US Labor Department headquarters building in Washington DC, the United States, November 17, 2026. The official said there had been {{1}} in unemployment insurance claims from {{2}} people and an {{3}} number of changes to claimants' email and banking information. The actions {{4}} by state.",
+          "cn": "一位政府官员周三表示，过去六天里，人工智能（AI）攻击袭击了至少17个州的失业系统，导致至少七个州将门户网站下线。一个受影响州的官员（未获授权公开讲话）称，美国劳工部在周三与各州举行的会议上获悉了这些攻击。攻击始于12月4日。一块标牌标明了美国华盛顿特区美国劳工部总部大楼的位置，拍摄于2026年11月17日。该官员表示，来自已故人员的失业保险申请激增，且申请人的电子邮件和银行信息出现异常数量的更改。这些行为因州而异。"
+        },
+        {
+          "en": "At one point on Wednesday evening, sites in at least nine states were offline. It was unclear whether all of them were related to the attacks. The states were Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin. Some states posted notices {{5}} people with unemployment claims to call while the sites were down. The Department of Labor did not immediately respond to questions. In Wisconsin, Britt Cudaback, a spokesperson for Governor Tony Evers, said officials \"{{6}} took the state's unemployment insurance portal offline to {{7}} claimants' information while {{8}} security concerns raised by reports of bad actors attempting to {{9}} states' unemployment insurance system programs.\"\nShe added that IT staffers were working to {{10}} the portal and claims continued to be processed in the meantime.",
+          "cn": "周三晚上某一时刻，至少九个州的网站处于离线状态。目前尚不清楚是否所有网站都与攻击有关。这些州是堪萨斯州、马里兰州、密苏里州、新泽西州、宾夕法尼亚州、南卡罗来纳州、南达科他州、得克萨斯州和威斯康星州。一些州发布了通知，指示有失业申请的人在网站关闭期间拨打电话。劳工部没有立即回应问题。在威斯康星州，州长托尼·埃弗斯的发言人布里特·库达巴克表示，官员们“暂时将该州的失业保险门户下线，以保护申请人的信息，同时处理因有不良行为者试图渗透各州失业保险系统项目的报告而引发的安全担忧。”她补充说，IT人员正在努力恢复门户，与此同时申请仍在继续处理。"
+        },
+        {
+          "en": "Haywood Talcove, CEO of LexisNexis Risk Solutions Government, said he believes the attacks could soon become more {{11}}, or may already be, and that government agencies need to block AI agents for now before problems get worse. He is particularly concerned about the {{12}} impact on state {{13}} departments as bad actors, possibly overseas, use AI programs to try to steal from governments. The outages follow several high-profile cyberattacks that appeared to involve AI tools, which have grown dramatically in capability. In a span of several days last month, cyberattacks on the Canadian government, Britain's pensions department and an unclassified CIA system came to light. The ability of powerful new AI models to detect {{14}} has {{15}} a scramble to patch software before organizations can be hacked. Updates pushed onto sometimes {{16}} software can, in turn, lead to other glitches.",
+          "cn": "LexisNexis Risk Solutions Government首席执行官海伍德·塔尔科夫表示，他认为攻击可能很快会变得更加广泛，或者可能已经如此，政府机构需要暂时阻止AI代理，以防问题恶化。他特别担心对州税务部门的潜在影响，因为不良行为者（可能来自海外）利用AI程序试图从政府窃取。这些中断发生之前，几起备受瞩目的网络攻击似乎涉及AI工具，而这些工具的能力已急剧增长。上个月几天之内，对加拿大政府、英国养老金部门和中央情报局一个非机密系统的网络攻击相继曝光。强大的新型AI模型检测漏洞的能力引发了在组织被黑客攻击之前修补软件的争抢。推送到有时脆弱的软件上的更新反过来可能导致其他故障。"
+        }
+      ],
+      "blanks": [
+        {
+          "id": 0,
+          "answer": "authorized",
+          "hint": "adj. 经授权的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 1,
+          "answer": "spikes",
+          "hint": "n. 激增",
+          "difficulty": "medium"
+        },
+        {
+          "id": 2,
+          "answer": "deceased",
+          "hint": "adj. 已故的",
+          "difficulty": "hard"
+        },
+        {
+          "id": 3,
+          "answer": "unusual",
+          "hint": "adj. 不寻常的",
+          "difficulty": "easy"
+        },
+        {
+          "id": 4,
+          "answer": "varied",
+          "hint": "v. 变化（过去式）",
+          "difficulty": "easy"
+        },
+        {
+          "id": 5,
+          "answer": "directing",
+          "hint": "v. 指示（现在分词）",
+          "difficulty": "medium"
+        },
+        {
+          "id": 6,
+          "answer": "temporarily",
+          "hint": "adv. 暂时地",
+          "difficulty": "medium"
+        },
+        {
+          "id": 7,
+          "answer": "protect",
+          "hint": "v. 保护",
+          "difficulty": "easy"
+        },
+        {
+          "id": 8,
+          "answer": "addressing",
+          "hint": "v. 处理（现在分词）",
+          "difficulty": "medium"
+        },
+        {
+          "id": 9,
+          "answer": "infiltrate",
+          "hint": "v. 渗透",
+          "difficulty": "hard"
+        },
+        {
+          "id": 10,
+          "answer": "restore",
+          "hint": "v. 恢复",
+          "difficulty": "medium"
+        },
+        {
+          "id": 11,
+          "answer": "widespread",
+          "hint": "adj. 广泛的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 12,
+          "answer": "potential",
+          "hint": "adj. 潜在的",
+          "difficulty": "medium"
+        },
+        {
+          "id": 13,
+          "answer": "revenue",
+          "hint": "n. 收入",
+          "difficulty": "medium"
+        },
+        {
+          "id": 14,
+          "answer": "vulnerabilities",
+          "hint": "n. 漏洞",
+          "difficulty": "hard"
+        },
+        {
+          "id": 15,
+          "answer": "triggered",
+          "hint": "v. 引发（过去式）",
+          "difficulty": "medium"
+        },
+        {
+          "id": 16,
+          "answer": "brittle",
+          "hint": "adj. 脆弱的",
+          "difficulty": "hard"
+        }
+      ],
+      "fullText": "Artificial intelligence (AI) attacks hit at least 17 states' unemployment systems over the last six days, causing at least seven to take their portals offline, a government official said on Wednesday.\nAn official in an affected state, who was not authorized to speak publicly, said the US Department of Labor was told about the attacks at a meeting with states on Wednesday. The attacks began on December 4.\nA sign makes the location of the US Labor Department headquarters building in Washington DC, the United States, November 17, 2026. \nThe official said there had been spikes in unemployment insurance claims from deceased people and an unusual number of changes to claimants' email and banking information. The actions varied by state.\nAt one point on Wednesday evening, sites in at least nine states were offline. It was unclear whether all of them were related to the attacks. The states were Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin.\nSome states posted notices directing people with unemployment claims to call while the sites were down.\nThe Department of Labor did not immediately respond to questions.\nIn Wisconsin, Britt Cudaback, a spokesperson for Governor Tony Evers, said officials \"temporarily took the state's unemployment insurance portal offline to protect claimants' information while addressing security concerns raised by reports of bad actors attempting to infiltrate states' unemployment insurance system programs.\"\nShe added that IT staffers were working to restore the portal and claims continued to be processed in the meantime.\nHaywood Talcove, CEO of LexisNexis Risk Solutions Government, said he believes the attacks could soon become more widespread, or may already be, and that government agencies need to block AI agents for now before problems get worse.\nHe is particularly concerned about the potential impact on state revenue departments as bad actors, possibly overseas, use AI programs to try to steal from governments.\nThe outages follow several high-profile cyberattacks that appeared to involve AI tools, which have grown dramatically in capability.\nIn a span of several days last month, cyberattacks on the Canadian government, Britain's pensions department and an unclassified CIA system came to light.\nThe ability of powerful new AI models to detect vulnerabilities has triggered a scramble to patch software before organizations can be hacked. Updates pushed onto sometimes brittle software can, in turn, lead to other glitches.",
+      "fullTextCn": "一位政府官员周三表示，过去六天里，人工智能（AI）攻击袭击了至少17个州的失业系统，导致至少七个州将门户网站下线。一个受影响州的官员（未获授权公开讲话）称，美国劳工部在周三与各州举行的会议上获悉了这些攻击。攻击始于12月4日。一块标牌标明了美国华盛顿特区美国劳工部总部大楼的位置，拍摄于2026年11月17日。该官员表示，来自已故人员的失业保险申请激增，且申请人的电子邮件和银行信息出现异常数量的更改。这些行为因州而异。\n\n周三晚上某一时刻，至少九个州的网站处于离线状态。目前尚不清楚是否所有网站都与攻击有关。这些州是堪萨斯州、马里兰州、密苏里州、新泽西州、宾夕法尼亚州、南卡罗来纳州、南达科他州、得克萨斯州和威斯康星州。一些州发布了通知，指示有失业申请的人在网站关闭期间拨打电话。劳工部没有立即回应问题。在威斯康星州，州长托尼·埃弗斯的发言人布里特·库达巴克表示，官员们“暂时将该州的失业保险门户下线，以保护申请人的信息，同时处理因有不良行为者试图渗透各州失业保险系统项目的报告而引发的安全担忧。”她补充说，IT人员正在努力恢复门户，与此同时申请仍在继续处理。\n\nLexisNexis Risk Solutions Government首席执行官海伍德·塔尔科夫表示，他认为攻击可能很快会变得更加广泛，或者可能已经如此，政府机构需要暂时阻止AI代理，以防问题恶化。他特别担心对州税务部门的潜在影响，因为不良行为者（可能来自海外）利用AI程序试图从政府窃取。这些中断发生之前，几起备受瞩目的网络攻击似乎涉及AI工具，而这些工具的能力已急剧增长。上个月几天之内，对加拿大政府、英国养老金部门和中央情报局一个非机密系统的网络攻击相继曝光。强大的新型AI模型检测漏洞的能力引发了在组织被黑客攻击之前修补软件的争抢。推送到有时脆弱的软件上的更新反过来可能导致其他故障。"
+    }
+  ]
+}
